@@ -1,0 +1,1684 @@
+<!doctype html>
+<!--
+  Free website template by 8B: https://8b.com/templates/outre/
+  Source: https://github.com/8bsite/fashion-brand-website-template
+  MIT License (code) https://8b.com/ · Drawing plates: generated SVG placeholders in plates/ · Fonts: Google Fonts (OFL)
+  Adapted as the architectural portfolio of Fatima Aliyu. One HTML file plus the plates folder, no build step.
+  Scroll motion: CSS scroll-driven animations and an inline script, no libraries.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fatima Aliyu — Architectural Designer, BIM &amp; Computational Design</title>
+<meta name="claude:search" content="A one-page architectural portfolio for an architectural designer and BIM and computational design specialist. Visitors scroll through selected projects that open as drawing sheets, an education and practice timeline, research, a five-band toolkit and contact details. White and ink pages with giant grotesk type, bold colour bands, generated architectural drawing plates and floating 3D architectural models, plus a draggable 3D analysis surface. Also: architect portfolio, CV website, personal site.">
+
+<meta name="description" content="Portfolio of Fatima Aliyu, Assoc. AIA: architectural designer and BIM and computational design specialist. MIT M.Arch 2024, PhD candidate at The Bartlett, UCL.">
+<meta name="generator" content="8B Templates">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fatima Aliyu — Architectural Designer, BIM &amp; Computational Design">
+<meta property="og:description" content="Parametric Revit families, Dynamo and Rhino.Inside.Revit pipelines, and research that links computational geometry to construction assemblies.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%231f4fd6'%2F%3E%3Ctext%20x%3D'32'%20y%3D'43'%20font-family%3D'Arial%2CHelvetica%2Csans-serif'%20font-size%3D'28'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23ffffff'%3EFA%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* latin-ext */
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZqljm0U0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Iayoxdg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style data-8b-part="layers">
+@layer tokens, base, atoms, layout, sections, scenes;
+</style>
+<style data-8b-part="tokens">
+@layer tokens {
+:root {
+  --color-1: #ffffff;
+  --color-2: #111111;
+  --color-3: #767676;
+  --color-4: #555555;
+  --color-5: #e6e6e6;
+  --color-6: #f2f2f2;
+  --color-7: #a6a6a6;
+  /* five material colours: terracotta, timber, blueprint, concrete, glass */
+  --color-8: #c2452d;
+  --color-9: #e0a43a;
+  --color-10: #1f4fd6;
+  --color-11: #cfcac0;
+  --color-12: #a9d8ec;
+  --font-1: "Schibsted Grotesk", "Schibsted Grotesk Fallback", Arial, sans-serif;
+  --font-2: "Host Grotesk", "Host Grotesk Fallback", Arial, sans-serif;
+  --radius-1: 14px;
+  --radius-2: 999px;
+  --shadow-1: 0 34px 60px -24px color-mix(in srgb, var(--color-2) 45%, transparent);
+  --space-1: clamp(16px, 2.6vw, 34px);
+}
+}
+</style>
+<style data-8b-part="base">
+@layer base {
+@font-face { font-family: "Schibsted Grotesk Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 92.1%; ascent-override: 106.4%; descent-override: 28.2%; line-gap-override: 0%; }
+@font-face { font-family: "Schibsted Grotesk Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 99.5%; ascent-override: 98.5%; descent-override: 26.1%; line-gap-override: 0%; }
+@font-face { font-family: "Schibsted Grotesk Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 98.3%; ascent-override: 99.7%; descent-override: 26.5%; line-gap-override: 0%; }
+@font-face { font-family: "Host Grotesk Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 103.3%; ascent-override: 98.8%; descent-override: 31%; line-gap-override: 0%; }
+@font-face { font-family: "Host Grotesk Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 97.1%; ascent-override: 105%; descent-override: 33%; line-gap-override: 0%; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-1); color: var(--color-2); font-family: var(--font-2); font-size: 15px; line-height: 1.55; font-weight: 400; letter-spacing: normal; text-transform: none; font-style: normal; }
+img { display: block; max-width: 100%; }
+h1, h2, h3, p, ul, ol, figure, blockquote, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--color-2); outline-offset: 3px; }
+.u-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+}
+</style>
+<style data-8b-part="system">
+@layer atoms {
+.m-text { font-family: var(--font-2); font-size: 15px; font-weight: 400; line-height: 1.55; letter-spacing: normal; text-transform: none; font-style: normal; }
+.m-text-2 { font-family: var(--font-1); font-size: 120px; font-weight: 900; line-height: .84; letter-spacing: -.035em; text-transform: uppercase; font-style: normal; }
+.m-text-3 { font-family: var(--font-1); font-size: 40px; font-weight: 600; line-height: 1.1; letter-spacing: -.01em; text-transform: uppercase; font-style: normal; }
+.m-text-4 { font-family: var(--font-2); font-size: 12px; font-weight: 600; line-height: 1.45; letter-spacing: .05em; text-transform: uppercase; font-style: normal; }
+.m-text-5 { font-family: var(--font-2); font-size: 13px; font-weight: 400; line-height: 1.55; letter-spacing: normal; text-transform: none; font-style: normal; color: var(--color-4); }
+.m-text-6 { font-family: var(--font-1); font-size: 72px; font-weight: 500; line-height: 1; letter-spacing: -.03em; text-transform: uppercase; font-style: normal; }
+.m-text-7 { font-family: var(--font-1); font-size: 30px; font-weight: 700; line-height: 1.15; letter-spacing: -.015em; text-transform: none; font-style: normal; }
+.m-text-8 { font-family: var(--font-2); font-size: 13px; font-weight: 400; line-height: 1.55; letter-spacing: normal; text-transform: none; font-style: normal; color: var(--color-7); }
+
+.m-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 22px; border: 1.5px solid var(--color-2); border-radius: var(--radius-2); background: transparent; color: var(--color-1); font-family: var(--font-2); font-size: 14px; font-weight: 500; line-height: 1; letter-spacing: normal; text-transform: none; cursor: pointer; isolation: isolate; overflow: hidden; }
+.m-btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-2); clip-path: inset(0 0 0 0); transition: clip-path .45s cubic-bezier(.7, 0, .2, 1); }
+.m-btn__label { position: relative; transition: color .3s ease .05s; }
+.m-btn-2 { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 0 18px; border: 1.5px solid var(--color-1); border-radius: var(--radius-2); background: transparent; color: var(--color-2); font-family: var(--font-2); font-size: 13px; font-weight: 500; line-height: 1; letter-spacing: normal; text-transform: none; cursor: pointer; isolation: isolate; overflow: hidden; }
+.m-btn-2::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-1); clip-path: inset(0 0 0 0); transition: clip-path .45s cubic-bezier(.7, 0, .2, 1); }
+.m-btn-2__label { position: relative; transition: color .3s ease .05s; }
+.m-btn-2:focus-visible { outline-color: var(--color-1); }
+@media (hover: hover) {
+  .m-btn:hover::before, .m-btn-2:hover::before { clip-path: inset(0 0 0 100%); }
+  .m-btn:hover .m-btn__label { color: var(--color-2); }
+  .m-btn-2:hover .m-btn-2__label { color: var(--color-1); }
+}
+.m-link { position: relative; display: inline-block; font-family: var(--font-2); font-size: 14px; font-weight: 500; line-height: 1.3; letter-spacing: normal; text-transform: none; font-style: normal; padding: 2px 4px; margin: -2px -4px; }
+.m-link::after { content: ""; position: absolute; inset: 0; background: var(--color-1); mix-blend-mode: difference; transform: scaleX(0); transform-origin: 100% 50%; transition: transform .45s cubic-bezier(.7, 0, .2, 1); pointer-events: none; }
+@media (hover: hover) {
+  .m-link:hover::after { transform: scaleX(1); transform-origin: 0 50%; }
+}
+.m-link-2 { position: relative; display: inline-block; font-family: var(--font-1); font-size: 72px; font-weight: 500; line-height: 1; letter-spacing: -.03em; text-transform: uppercase; font-style: normal; padding: 0 .08em; margin: 0 -.08em; }
+.m-link-2::after { content: ""; position: absolute; inset: 0; background: var(--color-1); mix-blend-mode: difference; transform: scaleX(0); transform-origin: 100% 50%; transition: transform .5s cubic-bezier(.7, 0, .2, 1); pointer-events: none; }
+@media (hover: hover) {
+  .m-link-2:hover::after { transform: scaleX(1); transform-origin: 0 50%; }
+}
+.m-icon { position: relative; display: inline-grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: var(--radius-2); background: var(--color-6); color: var(--color-2); cursor: pointer; isolation: isolate; }
+.m-icon::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--color-2); transform: scale(0); transition: transform .4s cubic-bezier(.7, 0, .2, 1); }
+.m-icon svg { width: 18px; height: 18px; transition: color .3s ease; }
+@media (hover: hover) {
+  .m-icon:hover::before { transform: scale(1); }
+  .m-icon:hover { color: var(--color-1); }
+}
+.m-badge { display: inline-flex; align-items: center; min-height: 26px; padding: 0 12px; border-radius: var(--radius-2); background: var(--color-2); color: var(--color-1); font-family: var(--font-2); font-size: 11px; font-weight: 500; line-height: 1; letter-spacing: .02em; text-transform: none; font-style: normal; }
+.m-photo { position: relative; overflow: hidden; background: var(--color-6); box-shadow: var(--shadow-1); }
+.m-photo > img { width: 100%; height: 100%; object-fit: cover; }
+.m-field { display: grid; gap: 6px; }
+.m-field__label { font-family: var(--font-2); font-size: 12px; font-weight: 600; line-height: 1.4; letter-spacing: .05em; text-transform: uppercase; }
+.m-field__input { width: 100%; min-height: 46px; padding: 10px 0; border: 0; border-bottom: 1.5px solid currentColor; border-radius: 0; background: transparent; font-family: var(--font-2); font-size: 16px; line-height: 1.4; }
+.m-field__input:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+textarea.m-field__input { resize: vertical; min-height: 92px; }
+/* grid bubble: the round axis tag of an architectural drawing */
+.m-bubble { display: inline-grid; place-items: center; width: 26px; height: 26px; border: 1px solid var(--color-3); border-radius: 50%; background: var(--color-1); color: var(--color-3); font-family: var(--font-2); font-size: 11px; font-weight: 600; line-height: 1; }
+}
+</style>
+<style data-8b-part="layout">
+@layer layout {
+.l-wrap { padding-inline: var(--space-1); }
+}
+</style>
+<style data-8b-part="section:nav">
+@layer sections {
+#nav { position: fixed; inset: 0 0 auto 0; z-index: 50; background: var(--color-1); border-bottom: 1px solid var(--color-5); transition: transform .45s cubic-bezier(.6, 0, .2, 1); }
+#nav.is-hidden { transform: translateY(-100%); }
+#nav .nav__bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: 72px; }
+#nav .nav__logo { display: inline-flex; align-items: center; gap: 10px; justify-self: start; font-family: var(--font-1); font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1; white-space: nowrap; }
+#nav .nav__logo svg { width: 34px; height: 34px; flex: none; }
+#nav .nav__links { display: flex; gap: 34px; }
+#nav .nav__tools { display: flex; gap: 8px; justify-self: end; align-items: center; }
+#nav .nav__menu { display: none; }
+#nav .nav__sheet { position: fixed; inset: 0; z-index: 60; display: none; flex-direction: column; justify-content: space-between; padding: 88px var(--space-1) 32px; background: var(--color-2); color: var(--color-1); }
+#nav .nav__sheet.is-open { display: flex; }
+#nav .nav__sheet ul { display: grid; gap: 14px; }
+#nav .nav__sheet .m-link-2 { font-size: 12vw; }
+#nav .nav__close { position: absolute; top: 14px; right: var(--space-1); }
+@media (max-width: 760px) {
+  #nav .nav__bar { height: 64px; grid-template-columns: 1fr auto; }
+  #nav .nav__bar > nav { display: none; }
+  #nav .nav__menu { display: inline-grid; }
+  #nav .nav__logo { font-size: 19px; }
+}
+}
+</style>
+<style data-8b-part="section:opening">
+@layer sections {
+#opening { position: relative; overflow-x: clip; isolation: isolate; }
+#opening .hero { position: relative; height: 100svh; min-height: 620px; padding-top: 72px; }
+#opening .hero__stage { position: relative; height: 100%; container-type: size; --ph: 91cqh; --pt: 3cqh; --pw: calc(var(--ph) * 2 / 3); --pl: calc(50cqw - var(--pw) / 2); }
+#opening .hero__grid { position: absolute; inset: 0; pointer-events: none; }
+#opening .hero__grid i { position: absolute; background: var(--color-5); }
+#opening .hero__grid i:nth-child(1) { left: var(--space-1); right: var(--space-1); top: 30cqh; height: 1px; }
+#opening .hero__grid i:nth-child(2) { left: 74cqw; top: 30cqh; bottom: 0; width: 1px; }
+#opening .hero__grid i:nth-child(3) { left: var(--space-1); right: var(--space-1); top: 75cqh; height: 1px; }
+#opening .hero__grid i:nth-child(4) { left: 23cqw; top: 0; height: 30cqh; width: 1px; }
+#opening .hero__grid .m-bubble { position: absolute; }
+#opening .hero__grid .m-bubble:nth-of-type(1) { right: var(--space-1); top: 30cqh; translate: 0 -50%; }
+#opening .hero__grid .m-bubble:nth-of-type(2) { right: var(--space-1); top: 75cqh; translate: 0 -50%; }
+#opening .hero__grid .m-bubble:nth-of-type(3) { left: 23cqw; top: 2cqh; translate: -50% 0; }
+#opening .hero__grid .m-bubble:nth-of-type(4) { left: 74cqw; top: 30cqh; translate: -50% -50%; }
+#opening .hero__intro { position: absolute; left: var(--space-1); top: 4cqh; display: grid; gap: 14px; max-width: 200px; }
+#opening .hero__thumb { width: 84px; height: 84px; border-radius: var(--radius-1); overflow: hidden; background: var(--color-6); }
+#opening .hero__thumb img { width: 100%; height: 100%; object-fit: cover; }
+#opening .hero__intro .m-text-4 { font-size: 14px; line-height: 1.5; }
+#opening .hero__aside { position: absolute; z-index: 5; right: var(--space-1); top: 6cqh; width: min(300px, 26cqw); display: grid; gap: 18px; justify-items: start; }
+#opening .hero__kicker { position: absolute; left: 13cqw; bottom: calc(8cqh + var(--title) * 2 * .84 + 10px); z-index: 1; }
+#opening .hero__corner { position: absolute; bottom: 4cqh; z-index: 1; }
+#opening .hero__corner--l { left: var(--space-1); }
+#opening .hero__corner--r { right: var(--space-1); text-align: right; }
+#opening .hero__stage { --title: min(26cqh, calc(80cqw / (6 * .64))); }
+#opening .hero__type { position: absolute; left: 0; right: 0; bottom: 8cqh; text-align: center; }
+#opening .hero__title { display: block; }
+#opening .hero__line { display: block; width: fit-content; margin-inline: auto; white-space: nowrap; font-size: min(26cqh, calc(80cqw / (var(--len) * .64))); }
+#opening .hero__line[data-line="2"] { font-size: min(26cqh, calc(60cqw / (var(--len) * .64))); }
+#opening .hero__type--fill { z-index: 1; }
+#opening .hero__panel { position: absolute; z-index: 3; left: var(--pl); top: var(--pt); width: var(--pw); height: var(--ph); margin: 0; pointer-events: none; }
+#opening .hero__shade { position: absolute; inset: 0; box-shadow: var(--shadow-1); opacity: 0; }
+#opening .hero__frame { position: absolute; inset: 0; overflow: hidden; background: var(--color-10); }
+#opening .hero__img { width: 100%; height: 100%; object-fit: cover; scale: 1.14; }
+#opening .hero__ghost { position: absolute; inset: 0; z-index: 4; pointer-events: none; clip-path: polygon(var(--pl) var(--pt), calc(var(--pl) + var(--pw)) var(--pt), calc(var(--pl) + var(--pw)) calc(var(--pt) + var(--ph)), var(--pl) calc(var(--pt) + var(--ph))); }
+#opening .hero__ghost .hero__line { color: transparent; -webkit-text-stroke: 2px var(--color-1); }
+/* CAD crosshair: follows a fine pointer over the first screen and reads out its coordinates */
+#opening .hero__cad { position: absolute; inset: 0; z-index: 6; pointer-events: none; opacity: 0; transition: opacity .3s ease; mix-blend-mode: difference; --x: 50%; --y: 50%; }
+#opening .hero__cad.is-on { opacity: 1; }
+#opening .hero__cad i { position: absolute; background: var(--color-1); }
+#opening .hero__cad i:nth-child(1) { left: 0; right: 0; top: var(--y); height: 1px; }
+#opening .hero__cad i:nth-child(2) { top: 0; bottom: 0; left: var(--x); width: 1px; }
+#opening .hero__xy { position: absolute; left: calc(var(--x) + 10px); top: calc(var(--y) + 8px); color: var(--color-1); font-size: 10px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (pointer: fine) { #opening .hero__stage { cursor: crosshair; } }
+
+#opening .about { position: relative; min-height: 100svh; padding: 12svh var(--space-1) 8svh; display: grid; grid-template-rows: auto 1fr auto; }
+#opening .about__frame { position: absolute; left: var(--space-1); top: 10svh; width: 30%; height: 36svh; border: 1px solid var(--color-5); border-right: 0; pointer-events: none; }
+#opening .about__statement { justify-self: end; max-width: 900px; text-align: right; font-size: clamp(24px, 3.3vw, 46px); --fill-from: var(--color-3); }
+#opening .about__middle { position: relative; display: grid; align-items: center; min-height: 440px; }
+#opening .about__row { position: relative; overflow: hidden; margin-inline: calc(var(--space-1) * -1); padding-block: .04em; }
+#opening .about__track { display: block; white-space: nowrap; text-align: center; color: var(--color-3); font-weight: 800; font-size: calc(96vw / (var(--len) * .58)); line-height: .9; }
+#opening .about__lens { position: absolute; inset: 0; z-index: 5; display: flex; align-items: center; pointer-events: none; clip-path: polygon(0 0, 0 0, 0 0); }
+#opening .about__lens .about__track { color: transparent; -webkit-text-stroke: 2px var(--color-1); }
+#opening .about__stack { position: absolute; z-index: 2; left: 50%; top: 50%; width: min(300px, 36vw); aspect-ratio: 4 / 5; translate: -50% -50%; }
+#opening .about__card { position: absolute; inset: 0; }
+#opening .about__card--back { rotate: -2deg; translate: -14% 6%; }
+#opening .about__card--front { rotate: 8deg; translate: 12% -4%; }
+#opening .about__note { max-width: 300px; }
+@media (max-width: 760px) {
+  #opening .hero { padding-top: 64px; }
+  #opening .hero__stage { --ph: 46cqh; --pt: 26cqh; }
+  #opening .hero__grid i:nth-child(2), #opening .hero__grid i:nth-child(4), #opening .hero__grid .m-bubble:nth-of-type(n+3) { display: none; }
+  #opening .hero__grid i:nth-child(1) { top: 18cqh; }
+  #opening .hero__grid i:nth-child(3) { top: 72cqh; }
+  #opening .hero__grid .m-bubble:nth-of-type(1) { top: 18cqh; }
+  #opening .hero__grid .m-bubble:nth-of-type(2) { top: 72cqh; }
+  #opening .hero__intro { top: 3cqh; grid-template-columns: 56px 1fr; align-items: center; max-width: none; right: var(--space-1); }
+  #opening .hero__thumb { width: 56px; height: 56px; }
+  #opening .hero__intro .m-text-4 { font-size: 12px; }
+  #opening .hero__type { bottom: 30cqh; }
+  #opening .hero__stage { --title: calc(92cqw / (6 * .64)); }
+  #opening .hero__line { font-size: calc(92cqw / (var(--len) * .64)); }
+  #opening .hero__line[data-line="2"] { font-size: calc(69cqw / (var(--len) * .64)); }
+  #opening .hero__kicker { left: var(--space-1); bottom: calc(30cqh - 40px); }
+  #opening .hero__aside { top: auto; bottom: 7cqh; left: var(--space-1); right: var(--space-1); width: auto; grid-template-columns: 1fr auto; align-items: end; gap: 14px; }
+  #opening .hero__corner { display: none; }
+  #opening .about { padding-top: 10svh; }
+  #opening .about__frame { display: none; }
+  #opening .about__statement { font-size: clamp(22px, 6.4vw, 30px); }
+  #opening .about__middle { min-height: 380px; }
+  #opening .about__stack { width: 44vw; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #opening .hero__rise { display: block; animation: hero-rise .95s cubic-bezier(.2, .7, .1, 1) backwards; }
+  #opening .hero__img { animation: hero-settle 1.1s cubic-bezier(.2, .7, .1, 1) backwards, hero-pan-in 2.75s ease-in-out 1.1s, hero-pan 5.5s ease-in-out 3.85s infinite alternate; }
+  #opening .hero__intro, #opening .hero__aside, #opening .hero__corner, #opening .hero__kicker { animation: hero-side .8s cubic-bezier(.2, .7, .1, 1) .15s backwards; }
+  #opening .hero__grid .m-bubble { animation: hero-fade .8s ease .4s backwards; }
+  #opening .hero__thumb { animation: hero-sway-in 2s ease-in-out 1s, hero-sway 4s ease-in-out 3s infinite alternate; }
+  #opening .hero__img[data-playing="false"], #opening .hero__thumb[data-playing="false"] { animation-play-state: paused; }
+}
+@keyframes hero-rise { from { translate: 0 18%; } }
+@keyframes hero-settle { from { scale: 1.3; } }
+@keyframes hero-pan-in { to { translate: 0 -4.5%; } }
+@keyframes hero-pan { from { translate: 0 -4.5%; } to { translate: 0 4.5%; } }
+@keyframes hero-side { from { translate: 0 24px; opacity: 0; } }
+@keyframes hero-fade { from { opacity: 0; } }
+@keyframes hero-sway-in { to { rotate: -7deg; translate: -4px 0; } }
+@keyframes hero-sway { from { rotate: -7deg; translate: -4px 0; } to { rotate: 7deg; translate: 6px 6px; } }
+}
+</style>
+<style data-8b-part="section:collections">
+@layer sections {
+#collections { position: relative; background: var(--color-2); color: var(--color-1); padding: 120px var(--space-1) 110px; overflow-x: clip; }
+#collections .col__head { display: grid; grid-template-columns: 1fr minmax(0, 860px); align-items: end; gap: 32px; }
+#collections .col__cap { color: var(--color-7); }
+#collections .col__statement { text-align: right; font-size: clamp(24px, 3.2vw, 44px); --fill-from: var(--color-3); }
+#collections .col__stage { position: relative; margin-top: 120px; }
+#collections .col__word { position: relative; z-index: 0; display: block; text-align: center; white-space: nowrap; font-size: calc((100vw - var(--space-1) * 2) / (var(--len) * .7)); line-height: .78; background: linear-gradient(180deg, var(--color-3) 10%, color-mix(in srgb, var(--color-3) 0%, transparent) 92%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+#collections .col__looks { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: -6vw; }
+#collections .col__look { display: grid; gap: 14px; align-content: start; }
+#collections .col__photo { aspect-ratio: 4 / 5; }
+#collections .col__no { position: absolute; z-index: 1; left: 10px; top: 10px; padding: 4px 8px; background: var(--color-1); color: var(--color-2); font-size: 11px; }
+#collections .col__meta { display: grid; gap: 2px; }
+#collections .col__meta .m-text-8 { font-size: 13px; }
+#collections .col__open { justify-self: start; }
+@media (max-width: 760px) {
+  #collections { padding-block: 84px 80px; }
+  #collections .col__head { grid-template-columns: 1fr; gap: 20px; }
+  #collections .col__statement { text-align: left; font-size: clamp(22px, 6.2vw, 30px); }
+  #collections .col__stage { margin-top: 64px; }
+  #collections .col__looks { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 12px; margin-top: -8vw; }
+}
+}
+</style>
+<style data-8b-part="section:index">
+@layer sections {
+#index { position: relative; padding: 130px var(--space-1) 140px; display: grid; grid-template-columns: 220px 1fr; gap: 24px; overflow-x: clip; }
+#index .idx__side { display: grid; gap: 14px; align-content: start; justify-items: start; padding-top: 18px; }
+#index .idx__body { position: relative; }
+#index .idx__rows { position: relative; display: grid; gap: 6px; }
+#index .idx__row { position: relative; z-index: 1; }
+#index .idx__row:nth-child(4n+1) { padding-left: 26%; }
+#index .idx__row:nth-child(4n+2) { padding-left: 2%; }
+#index .idx__row:nth-child(4n+3) { padding-left: 14%; }
+#index .idx__row:nth-child(4n+4) { padding-left: 6%; }
+#index .idx__link { font-size: clamp(34px, 5vw, 76px); color: var(--color-3); transition: color .35s ease; }
+#index .idx__row.is-active .idx__link { color: var(--color-2); }
+#index .idx__count { margin-left: 10px; vertical-align: top; color: var(--color-4); }
+#index .idx__role { display: block; margin-top: 2px; color: var(--color-4); }
+#index .idx__preview { position: absolute; z-index: 2; right: 1%; top: -12px; width: clamp(150px, 19vw, 270px); aspect-ratio: 4 / 5; rotate: 8deg; pointer-events: none; }
+#index .idx__shot { position: absolute; inset: 0; clip-path: inset(0 0 100% 0); }
+#index .idx__shot:first-child { clip-path: inset(0 0 0 0); }
+@media (max-width: 760px) {
+  #index { grid-template-columns: minmax(0, 1fr); padding-block: 90px 100px; }
+  #index .idx__side { grid-auto-flow: column; justify-content: space-between; align-items: center; padding-top: 0; }
+  #index .idx__rows { grid-template-columns: minmax(0, 1fr); }
+  #index .idx__row:nth-child(n) { padding-left: 0; padding-right: 29vw; }
+  #index .idx__count { margin-left: 4px; font-size: 10px; white-space: nowrap; }
+  #index .idx__link { font-size: 7.4vw; }
+  #index .idx__preview { right: 0; width: 27vw; }
+}
+}
+</style>
+<style data-8b-part="section:voice">
+@layer sections {
+#voice { position: relative; padding: 110px var(--space-1) 120px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 6vw, 96px); align-items: center; background: linear-gradient(90deg, var(--color-6), var(--color-1) 60%); }
+#voice .voice__media { position: relative; justify-self: end; width: min(100%, 440px); }
+#voice .voice__photo { aspect-ratio: 1; box-shadow: none; }
+#voice .voice__north { position: absolute; right: -30px; top: -30px; width: 72px; height: 72px; color: var(--color-2); }
+#voice .voice__quote { display: grid; gap: 22px; max-width: 580px; }
+#voice .voice__quote .m-text-7 { font-size: clamp(24px, 2.4vw, 34px); --fill-from: var(--color-3); }
+#voice .voice__who { color: var(--color-4); }
+@media (prefers-reduced-motion: no-preference) {
+  #voice .voice__north { animation: voice-spin 24s linear infinite; }
+  #voice .voice__north[data-playing="false"] { animation-play-state: paused; }
+}
+@keyframes voice-spin { to { rotate: 360deg; } }
+@media (max-width: 760px) {
+  #voice { grid-template-columns: 1fr; padding-block: 80px 90px; background: var(--color-1); }
+  #voice .voice__media { justify-self: start; width: 78%; }
+  #voice .voice__north { right: -22px; width: 56px; height: 56px; }
+}
+}
+</style>
+<style data-8b-part="section:arrivals">
+@layer sections {
+#arrivals { position: relative; padding: 40px 0 120px; overflow-x: clip; }
+#arrivals .arr__stage { position: relative; }
+#arrivals .arr__photo { position: relative; height: min(88svh, 62vw); min-height: 420px; overflow: hidden; background: var(--color-10); }
+#arrivals .arr__photo > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+#arrivals .arr__strip { position: absolute; top: 0; bottom: 0; overflow: hidden; }
+#arrivals .arr__strip img { position: absolute; top: 0; height: 100%; max-width: none; object-fit: cover; object-position: 50% 30%; }
+#arrivals .arr__shop { position: absolute; z-index: 4; left: 50%; top: 40%; width: 92px; height: 92px; translate: -50% -50%; background: var(--color-1); }
+#arrivals .arr__shop svg { width: 28px; height: 28px; }
+#arrivals .arr__photo::after { content: ""; position: absolute; inset: 40% 0 0 0; z-index: 2; background: linear-gradient(180deg, color-mix(in srgb, var(--color-2) 0%, transparent), color-mix(in srgb, var(--color-2) 78%, transparent) 78%); pointer-events: none; }
+#arrivals .arr__strip { z-index: 1; }
+#arrivals .arr__title { position: absolute; z-index: 3; left: var(--space-1); right: var(--space-1); bottom: .08em; display: block; white-space: nowrap; color: var(--color-1); font-size: calc((100vw - var(--space-1) * 2) / (var(--len) * .66)); -webkit-text-stroke: 2px var(--color-1); pointer-events: none; }
+#arrivals .arr__foot { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin: 36px var(--space-1) 0; }
+#arrivals .arr__foot .m-text-5 { max-width: 460px; }
+@media (max-width: 760px) {
+  #arrivals { padding-bottom: 90px; }
+  #arrivals .arr__photo { height: 72svh; min-height: 380px; }
+  #arrivals .arr__photo > img, #arrivals .arr__strip img { object-position: 50% 30%; }
+  #arrivals .arr__shop { width: 76px; height: 76px; }
+  #arrivals .arr__title { -webkit-text-stroke-width: 1.5px; }
+  #arrivals .arr__foot { flex-direction: column; align-items: start; }
+}
+}
+</style>
+<style data-8b-part="section:palette">
+@layer sections {
+#palette { position: relative; padding-top: 120px; }
+#palette .pal__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 32px; align-items: end; padding: 0 var(--space-1) 56px; }
+#palette .pal__head .m-text-3 { font-size: clamp(26px, 3.6vw, 52px); max-width: 760px; }
+#palette .pal__band { position: relative; min-height: max(70svh, 440px); padding: 28px var(--space-1) 36px; display: grid; grid-template-columns: 1fr minmax(0, 340px); grid-template-rows: auto 1fr auto; gap: 16px 32px; transform-origin: 50% 0%; }
+#palette .pal__band:nth-child(5n+1) { background: var(--color-8); color: var(--color-1); }
+#palette .pal__band:nth-child(5n+2) { background: var(--color-9); color: var(--color-2); }
+#palette .pal__band:nth-child(5n+3) { background: var(--color-10); color: var(--color-1); }
+#palette .pal__band:nth-child(5n+4) { background: var(--color-11); color: var(--color-2); }
+#palette .pal__band:nth-child(5n+5) { background: var(--color-12); color: var(--color-2); }
+#palette .pal__tag { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 16px; }
+#palette .pal__name { grid-column: 1; grid-row: 3; align-self: end; font-size: clamp(48px, 10.5vw, 170px); font-weight: 800; line-height: .82; }
+#palette .pal__use { grid-column: 2; grid-row: 3; align-self: end; }
+@media (max-width: 760px) {
+  #palette { padding-top: 56px; }
+  #palette .pal__head { grid-template-columns: 1fr; gap: 16px; padding-bottom: 40px; }
+  #palette .pal__band { min-height: max(62svh, 400px); grid-template-columns: 1fr; grid-template-rows: auto 1fr auto auto; }
+  #palette .pal__name { grid-row: 3; font-size: 14vw; }
+  #palette .pal__use { grid-column: 1; grid-row: 4; }
+}
+}
+</style>
+<style data-8b-part="section:studio">
+@layer sections {
+#studio { position: relative; padding: 140px var(--space-1) 130px; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+#studio .studio__photo { aspect-ratio: 5 / 4; rotate: -2deg; }
+#studio .studio__text { display: grid; gap: 26px; padding-top: 24px; }
+#studio .studio__title { font-size: clamp(26px, 2.7vw, 40px); --fill-from: var(--color-3); }
+#studio .studio__facts { display: grid; gap: 0; margin-top: 10px; }
+#studio .studio__fact { position: relative; display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 18px 0; }
+#studio .studio__rule { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--color-5); }
+#studio .studio__num { font-family: var(--font-1); font-size: 34px; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+@media (max-width: 760px) {
+  #studio { grid-template-columns: 1fr; padding-block: 90px; }
+  #studio .studio__fact { grid-template-columns: 1fr; gap: 6px; }
+}
+}
+</style>
+<style data-8b-part="section:notebook">
+@layer sections {
+#notebook { position: relative; min-height: 118svh; padding: 140px var(--space-1); display: grid; place-content: center; justify-items: center; gap: 28px; overflow-x: clip; }
+#notebook .nb__title { position: relative; z-index: 2; text-align: center; }
+#notebook .nb__line { display: block; white-space: nowrap; font-size: min(150px, calc(56vw / (var(--len) * .64))); line-height: .9; }
+#notebook .nb__note { position: relative; z-index: 2; max-width: 360px; text-align: center; }
+#notebook .nb__shots { position: absolute; inset: 0; pointer-events: none; }
+#notebook .nb__shot { position: absolute; width: clamp(140px, 16vw, 236px); }
+#notebook .nb__shot .m-photo { aspect-ratio: 1; box-shadow: none; }
+#notebook .nb__shot:nth-child(6n+1) { left: 9%; top: 12%; }
+#notebook .nb__shot:nth-child(6n+2) { right: 7%; top: 8%; width: clamp(120px, 13vw, 196px); }
+#notebook .nb__shot:nth-child(6n+3) { left: 3%; top: 56%; width: clamp(110px, 12vw, 180px); }
+#notebook .nb__shot:nth-child(6n+4) { right: 14%; top: 62%; }
+#notebook .nb__shot:nth-child(6n+5) { left: 25%; bottom: 2%; width: clamp(100px, 10vw, 150px); }
+#notebook .nb__shot:nth-child(6n+6) { right: 31%; top: 2%; width: clamp(100px, 10vw, 150px); }
+@media (max-width: 760px) {
+  #notebook { min-height: 0; padding-block: 90px 100px; place-content: start stretch; }
+  #notebook .nb__line { font-size: calc(90vw / (var(--len) * .64)); }
+  #notebook .nb__shots { position: relative; inset: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 16px; width: 100%; }
+  #notebook .nb__shot:nth-child(n) { position: relative; inset: auto; width: auto; }
+  #notebook .nb__shot:nth-child(3n+2) { translate: 0 22px; }
+}
+}
+</style>
+<style data-8b-part="section:models">
+@layer sections {
+/* 3D: floating models in the studies section and a draggable surface in research (three.js, loaded on approach) */
+#notebook .nb__models { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.nb__models canvas, .voice__model canvas { display: block; width: 100%; height: 100%; }
+#voice .voice__model { position: absolute; inset: 0; z-index: 1; cursor: grab; touch-action: pan-y; }
+#voice .voice__model.is-drag { cursor: grabbing; }
+#voice .voice__photo.is-3d { background: var(--color-12); }
+#voice .voice__photo > img { transition: opacity .6s ease; }
+#voice .voice__photo.is-3d > img { opacity: 0; }
+#voice .voice__hint { position: absolute; z-index: 2; left: 14px; bottom: 12px; color: var(--color-2); opacity: 0; transition: opacity .6s ease; pointer-events: none; }
+#voice .voice__photo.is-3d .voice__hint { opacity: 1; }
+@media (max-width: 760px) {
+  #notebook .nb__models { position: relative; inset: auto; width: 100%; height: 0; }
+  #notebook .nb__models.is-on { height: 54vw; }
+}
+}
+</style>
+<style data-8b-part="section:faq">
+@layer sections {
+#faq { padding: 120px var(--space-1); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); background: var(--color-6); }
+#faq .faq__side { display: grid; gap: 18px; align-content: start; justify-items: start; }
+#faq .faq__list { display: grid; }
+#faq .faq__item { position: relative; }
+#faq .faq__rule { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--color-3); }
+#faq summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; cursor: pointer; list-style: none; font-family: var(--font-1); font-size: clamp(18px, 1.6vw, 22px); font-weight: 600; line-height: 1.3; }
+#faq summary::-webkit-details-marker { display: none; }
+#faq summary::after { content: ""; flex: none; width: 14px; height: 14px; background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat, linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat; transition: rotate .35s ease; }
+#faq details[open] summary::after { rotate: 45deg; }
+#faq .faq__answer { padding: 0 0 24px; max-width: 640px; color: var(--color-4); display: grid; gap: 10px; }
+#faq .faq__answer strong { color: var(--color-2); font-weight: 600; }
+@media (max-width: 760px) {
+  #faq { grid-template-columns: 1fr; padding-block: 84px; }
+}
+}
+</style>
+<style data-8b-part="section:contact">
+@layer sections {
+#contact { position: relative; padding: 130px var(--space-1) 140px; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+#contact .ct__title { grid-column: 1 / -1; font-size: clamp(26px, 3.4vw, 48px); max-width: 900px; }
+#contact .ct__stores { position: relative; display: grid; }
+#contact .ct__store { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 260px); gap: 6px 24px; align-items: end; padding: 22px 0 24px; border-top: 1px solid var(--color-5); }
+#contact .ct__city { font-size: clamp(44px, 7vw, 104px); }
+#contact .ct__addr { grid-column: 2; grid-row: 1; }
+#contact .ct__store .m-link { grid-column: 2; justify-self: start; }
+#contact .ct__bar { position: absolute; left: calc(var(--space-1) * -1); right: 0; top: 0; z-index: 0; background: var(--color-2); pointer-events: none; }
+#contact .ct__store > * { position: relative; z-index: 1; transition: color .25s ease; }
+#contact .ct__store.is-lit { color: var(--color-1); }
+#contact .ct__store.is-lit .ct__addr { color: var(--color-7); }
+#contact .ct__store .m-link:focus-visible { outline-color: var(--color-3); }
+#contact .ct__form { display: grid; gap: 22px; padding-top: 22px; }
+#contact .ct__form .m-btn { justify-self: start; margin-top: 6px; }
+#contact .ct__status { min-height: 1.5em; }
+@media (max-width: 760px) {
+  #contact { grid-template-columns: 1fr; padding-block: 90px 100px; }
+  #contact .ct__store { grid-template-columns: 1fr; }
+  #contact .ct__addr, #contact .ct__store .m-link { grid-column: 1; grid-row: auto; }
+  #contact .ct__city { font-size: 15vw; }
+}
+}
+</style>
+<style data-8b-part="section:sheets">
+@layer sections {
+/* project sheets: each project opens as a drawing sheet with a title block */
+.dwg { width: min(1120px, calc(100vw - var(--space-1) * 2)); max-width: none; max-height: calc(100svh - 40px); padding: 0; border: 1.5px solid var(--color-2); background: var(--color-1); color: var(--color-2); overflow: auto; overscroll-behavior: contain; }
+.dwg::backdrop { background: color-mix(in srgb, var(--color-2) 72%, transparent); }
+.dwg__grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; }
+.dwg__main { display: grid; gap: 22px; align-content: start; padding: 26px; border-right: 1.5px solid var(--color-2); }
+.dwg__plate { aspect-ratio: 21 / 9; box-shadow: none; }
+.dwg__title { font-size: clamp(26px, 3vw, 42px); }
+.dwg__list { display: grid; }
+.dwg__list li { padding: 12px 0; border-top: 1px solid var(--color-5); }
+.dwg__block { display: grid; grid-auto-rows: min-content; align-content: start; }
+.dwg__cell { display: grid; gap: 4px; padding: 14px 18px; border-bottom: 1px solid var(--color-2); }
+.dwg__cell .m-text-4 { color: var(--color-3); font-size: 10px; }
+.dwg__cell--top { display: flex; justify-content: space-between; align-items: center; }
+.dwg__no { font-family: var(--font-1); font-size: 56px; font-weight: 900; line-height: .9; letter-spacing: -.03em; }
+@media (max-width: 760px) {
+  .dwg__grid { grid-template-columns: 1fr; }
+  .dwg__main { order: 2; padding: 18px; border-right: 0; }
+  .dwg__block { order: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dwg[open] { animation: dwg-in .5s cubic-bezier(.2, .7, .1, 1); }
+}
+@keyframes dwg-in { from { translate: 0 28px; opacity: 0; } }
+}
+</style>
+<style data-8b-part="section:footer">
+@layer sections {
+#footer { position: relative; background: var(--color-2); color: var(--color-1); padding: 90px var(--space-1) 28px; overflow-x: clip; }
+#footer .ft__top { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 6vw, 96px); padding-bottom: 64px; }
+#footer .ft__news { display: grid; gap: 22px; align-content: start; justify-items: start; max-width: 480px; }
+#footer .ft__cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+#footer .ft__cols ul { display: grid; gap: 12px; align-content: start; }
+#footer .m-link:focus-visible { outline-color: var(--color-1); }
+#footer .ft__rule { display: block; height: 1px; background: var(--color-3); }
+#footer .ft__mark { display: block; margin-top: 28px; text-align: center; white-space: nowrap; font-size: calc((100vw - var(--space-1) * 2) / (var(--len) * .7)); line-height: .8; }
+#footer .ft__legal { display: flex; justify-content: space-between; gap: 16px; margin-top: 24px; }
+@media (max-width: 760px) {
+  #footer { padding-top: 72px; }
+  #footer .ft__top { grid-template-columns: 1fr; gap: 48px; padding-bottom: 48px; }
+  #footer .ft__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #footer .ft__legal { flex-direction: column; gap: 4px; }
+}
+}
+</style>
+<style data-8b-part="motion">
+@layer scenes {
+[data-8b-live] { --ease-power3-inout: linear(0, 0, 0.0001, 0.0003, 0.0008, 0.0019, 0.004, 0.0075, 0.0128, 0.0205, 0.0313, 0.0457, 0.0648, 0.0892, 0.1201, 0.1582, 0.2048, 0.261, 0.3281, 0.4073, 0.5, 0.5927, 0.672, 0.739, 0.7952, 0.8418, 0.88, 0.9107, 0.9352, 0.9543, 0.9688, 0.9795, 0.9872, 0.9925, 0.996, 0.998, 0.9992, 0.9998, 1, 1, 1); }
+[data-8b-live] [data-8b-motion~="drop"] { animation-name: motion-drop-rotate, motion-drop-translate; animation-duration: 1.1s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="drop"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="rule"] { animation-name: motion-rule-scale; animation-duration: 1.2s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; transform: none; transform-origin: 0% 50%; }
+[data-8b-live] [data-8b-motion~="rule"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="fill"] { view-timeline: --motion-fill block; view-timeline-inset: 0; }
+[data-8b-live] [data-8b-motion~="fill"] .w { --motion-fill-at: calc(var(--i) * .7 / max(var(--n) - 1, 1)); animation-name: motion-fill; animation-timeline: --motion-fill; animation-range: cover calc(12vh + (100% - 64vh) * var(--motion-fill-at)) cover calc(12vh + (100% - 64vh) * (var(--motion-fill-at) + .3)); animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes motion-fill { from { color: var(--fill-from, var(--color-3)); } }
+@keyframes motion-drop-rotate { 0% { rotate: -9deg; } 100% { rotate: var(--drop-rotate-to, 0deg); } }
+@keyframes motion-drop-translate { 0% { translate: -12% 18%; } 100% { translate: 0px 0px; } }
+@keyframes motion-rule-scale { 0% { scale: 0 1; } 100% { scale: 1; } }
+}
+</style>
+<style data-8b-part="scene:opening">
+@property --opening-u { syntax: "<number>"; inherits: true; initial-value: 0; }
+@property --opening-f { syntax: "<number>"; inherits: true; initial-value: 0; }
+@layer scenes {
+[data-8b-live] #opening { --opening-x: calc(var(--opening-swing) * min(var(--opening-u), 1) + (var(--opening-dx) - var(--opening-swing)) * max(var(--opening-u) - 1, 0)); --opening-y: calc(var(--opening-dy) * var(--opening-f)); --opening-r: calc(-7deg * var(--opening-f)); --opening-s: calc(1 + (var(--opening-scale) - 1) * var(--opening-f)); view-timeline: --opening-t block; view-timeline-inset: 0; animation-name: opening-swing, opening-fly; animation-timeline: --opening-t; animation-range: contain 0% contain 78.125%; animation-timing-function: linear(0, 0.0024, 0.0096, 0.0215, 0.0381, 0.059, 0.0843, 0.1135, 0.1464, 0.1828, 0.2222, 0.2643, 0.3087, 0.3549, 0.4025, 0.451, 0.5, 0.549, 0.5975, 0.6451, 0.6913, 0.7357, 0.7778, 0.8172, 0.8536, 0.8865, 0.9157, 0.941, 0.9619, 0.9785, 0.9904, 0.9976, 1), linear(0, 0.002, 0.0078, 0.0176, 0.0313, 0.0488, 0.0703, 0.0957, 0.125, 0.1582, 0.1953, 0.2363, 0.2813, 0.3301, 0.3828, 0.4395, 0.5, 0.5605, 0.6172, 0.6699, 0.7188, 0.7637, 0.8047, 0.8418, 0.875, 0.9043, 0.9297, 0.9512, 0.9688, 0.9824, 0.9922, 0.998, 1); animation-fill-mode: both; }
+[data-8b-live] #opening .hero__panel { translate: var(--opening-x) var(--opening-y); rotate: var(--opening-r); scale: var(--opening-s); will-change: translate, rotate, scale; }
+[data-8b-live] #opening :is(.hero__ghost, .about__lens) { --opening-ca: calc(var(--opening-hw) * cos(var(--opening-r)) * var(--opening-s)); --opening-sa: calc(var(--opening-hw) * sin(var(--opening-r)) * var(--opening-s)); --opening-cb: calc(var(--opening-hh) * cos(var(--opening-r)) * var(--opening-s)); --opening-sb: calc(var(--opening-hh) * sin(var(--opening-r)) * var(--opening-s)); --opening-px: calc(var(--opening-ox) + var(--opening-x)); --opening-py: calc(var(--opening-oy) + var(--opening-y)); clip-path: polygon(calc(var(--opening-px) - var(--opening-ca) + var(--opening-sb)) calc(var(--opening-py) - var(--opening-sa) - var(--opening-cb)), calc(var(--opening-px) + var(--opening-ca) + var(--opening-sb)) calc(var(--opening-py) + var(--opening-sa) - var(--opening-cb)), calc(var(--opening-px) + var(--opening-ca) - var(--opening-sb)) calc(var(--opening-py) + var(--opening-sa) + var(--opening-cb)), calc(var(--opening-px) - var(--opening-ca) - var(--opening-sb)) calc(var(--opening-py) - var(--opening-sa) + var(--opening-cb))); }
+[data-8b-live] #opening .hero__shade { animation-name: opening-shade; animation-timeline: --opening-t; animation-range: contain 35.15625% contain 66.40625%; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #opening .hero__line { animation-timeline: --opening-t; animation-range: contain 0% contain 42.96875%; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0); animation-fill-mode: both; will-change: translate; }
+[data-8b-live] #opening .hero__line[data-line="1"] { animation-name: opening-line-1; }
+[data-8b-live] #opening .hero__line[data-line="2"] { animation-name: opening-line-2; }
+[data-8b-live] #opening .about__track { animation-name: opening-track; animation-timeline: --opening-t; animation-range: contain 0% contain 78.125%; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #opening .about__card { animation-timeline: --opening-t; animation-range: contain 46.875% contain 78.125%; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); animation-fill-mode: both; }
+[data-8b-live] #opening .about__card--back { animation-name: opening-card-back; }
+[data-8b-live] #opening .about__card--front { animation-name: opening-card-front; }
+[data-8b-live] #opening .about__statement .w { --opening-at: calc(.28 + var(--i) * .7 / max(var(--n) - 1, 1)); animation-name: motion-fill; animation-timeline: --opening-t; animation-range: contain calc(100% * var(--opening-at) / 1.28) contain calc(100% * (var(--opening-at) + .3) / 1.28); animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes opening-swing { 0% { --opening-u: 0; } 50% { --opening-u: 1; } 100% { --opening-u: 2; } }
+@keyframes opening-fly { from { --opening-f: 0; } to { --opening-f: 1; } }
+@keyframes opening-shade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes opening-line-1 { from { translate: 0 0; } to { translate: -46% 0; } }
+@keyframes opening-line-2 { from { translate: 0 0; } to { translate: 52% 0; } }
+@keyframes opening-track { from { translate: 16% 0; } to { translate: 0 0; } }
+@keyframes opening-card-back { from { rotate: 4deg; translate: -1% 6%; } }
+@keyframes opening-card-front { from { rotate: 1deg; translate: 0 0; } }
+}
+</style>
+<style data-8b-part="scene:deal">
+@layer scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #collections { timeline-scope: --collections-t1; }
+[data-8b-live] #collections .col__looks { view-timeline: --collections-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #collections .col__word { animation-name: collections-p-col-word-translate; animation-timeline: --collections-t1; animation-range: cover 12vh cover calc(41.3223% - 2.0496vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #collections .col__looks > li { animation-timeline: --collections-t1; animation-range: cover calc(8.6777% - 2.8926% * var(--i) + 9.0496vh + 0.9835vh * var(--i)) cover calc(50% - 2.8926% * var(--i) - 5vh + 0.9835vh * var(--i)); animation-timing-function: var(--ease-power2-inout), cubic-bezier(0.65, 0, 0.35, 1); animation-fill-mode: both; transform: none; }
+@keyframes collections-p-col-word-translate { 0% { translate: 0px 42%; } 100% { translate: 0px 0px; } }
+@keyframes collections-look-pile { 0% { translate: var(--collections-pile-x, 0px) var(--collections-pile-y, 0px); } 100% { translate: 0px 0px; } }
+@keyframes collections-li-col-look-rotate-4 { 0% { rotate: var(--collections-li-col-look-rotate-4-from, -9deg); } 100% { rotate: 0deg; } }
+[data-8b-live] #collections .col__looks > li { animation-name: collections-look-pile, collections-li-col-look-rotate-4; }
+}
+</style>
+<style data-8b-part="scene:index">
+@layer scenes {
+[data-8b-live] #index .idx__preview { transition: translate .7s cubic-bezier(0.25, 1, 0.5, 1), rotate .7s cubic-bezier(0.25, 1, 0.5, 1); }
+}
+</style>
+<style data-8b-part="scene:shutter">
+@layer scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #arrivals .arr__photo > img { visibility: hidden; }
+}
+}
+@layer scenes {
+[data-8b-live] #arrivals { timeline-scope: --arrivals-t1; }
+[data-8b-live] #arrivals .arr__photo { view-timeline: --arrivals-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #arrivals .arr__photo > div:is(:nth-child(2), :nth-child(3), :nth-child(4)), [data-8b-live] #arrivals .arr__title { animation-timeline: --arrivals-t1; animation-fill-mode: both; transform: none; }
+[data-8b-live] #arrivals .arr__photo > div:nth-child(2) { animation-name: arrivals-strip-up; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #arrivals .arr__title { animation-name: arrivals-title-translate, arrivals-title-color; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); }
+[data-8b-live] #arrivals .arr__photo > div:nth-child(3) { animation-name: arrivals-strip-down; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #arrivals .arr__photo > div:nth-child(4) { animation-name: arrivals-strip-up; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+@keyframes arrivals-strip-up { 0% { translate: 0px 24%; } 100% { translate: 0px 0px; } }
+@keyframes arrivals-title-translate { 0% { translate: 12% 0px; } 100% { translate: 0px 0px; } }
+@keyframes arrivals-title-color { from { color: transparent; } to { color: var(--color-1); } }
+@keyframes arrivals-strip-down { 0% { translate: 0px -24%; } 100% { translate: 0px 0px; } }
+@media (min-width: 761px) {
+  [data-8b-live] #arrivals .arr__photo > div:nth-child(2), [data-8b-live] #arrivals .arr__title { animation-range: cover 8vh cover calc(40.3226% - 0.0645vh); }
+  [data-8b-live] #arrivals .arr__photo > div:nth-child(3) { animation-range: cover calc(2.4194% + 7.5161vh) cover calc(42.7419% - 0.5484vh); }
+  [data-8b-live] #arrivals .arr__photo > div:nth-child(4) { animation-range: cover calc(4.8387% + 7.0323vh) cover calc(45.1613% - 1.0323vh); }
+  [data-8b-live] #arrivals .arr__photo > div:is(:nth-child(5), :nth-child(6)) { animation-timeline: --arrivals-t1; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+  [data-8b-live] #arrivals .arr__photo > div:nth-child(5) { animation-name: arrivals-strip-down; animation-range: cover calc(7.2581% + 6.5484vh) cover calc(47.5806% - 1.5161vh); }
+  [data-8b-live] #arrivals .arr__photo > div:nth-child(6) { animation-name: arrivals-strip-up; animation-range: cover calc(9.6774% + 6.0645vh) cover calc(50% - 2vh); }
+}
+@media (max-width: 760px) {
+  [data-8b-live] #arrivals .arr__photo > div:nth-child(2), [data-8b-live] #arrivals .arr__title { animation-range: cover 8vh cover calc(44.6429% - 0.9286vh); }
+  [data-8b-live] #arrivals .arr__photo > div:nth-child(3) { animation-range: cover calc(2.6786% + 7.4643vh) cover calc(47.3214% - 1.4643vh); }
+  [data-8b-live] #arrivals .arr__photo > div:nth-child(4) { animation-range: cover calc(5.3571% + 6.9286vh) cover calc(50% - 2vh); }
+}
+}
+</style>
+<style data-8b-part="scene:bands">
+@layer scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #palette .pal__band { position: sticky; top: 0; }
+}
+}
+@layer scenes {
+[data-8b-live] #palette { timeline-scope: --palette-t1, --palette-t2, --palette-t3, --palette-t4; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(-n+4) { animation-name: palette-band-scale; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(-n+4), [data-8b-live] #palette .pal__bands > li:nth-of-type(-n+4) > .pal__name { animation-range: cover 0% cover 100vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(2) { view-timeline: --palette-t1 block; view-timeline-inset: 0; animation-timeline: --palette-t2; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(3) { view-timeline: --palette-t2 block; view-timeline-inset: 0; animation-timeline: --palette-t3; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(4) { view-timeline: --palette-t3 block; view-timeline-inset: 0; animation-timeline: --palette-t4; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(5) { view-timeline: --palette-t4 block; view-timeline-inset: 0; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(1) { animation-timeline: --palette-t1; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(-n+4) > .pal__name { animation-name: palette-name-translate; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(1) > .pal__name { animation-timeline: --palette-t1; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(2) > .pal__name { animation-timeline: --palette-t2; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(3) > .pal__name { animation-timeline: --palette-t3; }
+[data-8b-live] #palette .pal__bands > li:nth-of-type(4) > .pal__name { animation-timeline: --palette-t4; }
+@keyframes palette-band-scale { 0% { scale: 1; } 100% { scale: 0.88; } }
+@keyframes palette-name-translate { 0% { translate: 0px 0px; } 100% { translate: 0px -70%; } }
+}
+</style>
+<style data-8b-part="scene:notebook">
+@layer scenes {
+[data-8b-live] #notebook { view-timeline: --notebook-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #notebook .nb__shots > li, [data-8b-live] #notebook .nb__title { animation-timeline: --notebook-t1; animation-range: cover 15vh cover 50%; animation-fill-mode: both; }
+[data-8b-live] #notebook .nb__shots > li { animation-name: notebook-shot-depth, notebook-shot-scale, notebook-shot-rotate; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+[data-8b-live] #notebook .nb__title { animation-name: notebook-title-weight; animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); }
+@keyframes notebook-shot-depth { from { translate: 0 calc(var(--notebook-depth) * min(300px, 34vh)); } }
+@keyframes notebook-shot-scale { 0% { scale: var(--notebook-scale-from, 1.04); } 100% { scale: 1; } }
+@keyframes notebook-shot-rotate { 0% { rotate: var(--notebook-rotate-from, -16.8deg); } 100% { rotate: 0deg; } }
+@keyframes notebook-title-weight { 0% { font-weight: 400; } 100% { font-weight: 900; } }
+}
+</style>
+<style data-8b-part="scene:stores">
+@layer scenes {
+[data-8b-live] #contact .ct__bar { transform-origin: 50% 0%; }
+}
+</style>
+<script data-8b-part="motion-gate">
+if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.supports('animation-timeline: view()')) document.documentElement.setAttribute('data-8b-live', '');
+</script>
+</head>
+<body>
+<!-- navigation: fixed bar: grid-bubble monogram and name, three links, path and email icons and a menu button; full-screen sheet with five links; hides on scroll down -->
+<header id="nav" data-8b-section="navigation">
+  <div class="nav__bar l-wrap">
+    <a class="nav__logo" href="#opening" aria-label="Fatima Aliyu, back to the top">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="currentColor" stroke-width="2"/><text x="17" y="21.6" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="currentColor">FA</text></svg>
+      <span>Fatima Aliyu</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav__links" data-8b-items=":scope > li">
+        <li><a class="m-link" href="#collections">Work</a></li>
+        <li><a class="m-link" href="#voice">Research</a></li>
+        <li><a class="m-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav__tools">
+      <a class="m-icon" href="#index"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 5.5 14.5 13h-5z" fill="currentColor"/></svg><span class="u-sr">Path: education and practice</span></a>
+      <a class="m-icon" href="mailto:fatimaaliyu3593@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6.5L20 7" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="u-sr">Email Fatima</span></a>
+      <button class="m-icon nav__menu" type="button" aria-expanded="false" aria-controls="nav-sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="u-sr">Open menu</span></button>
+    </div>
+  </div>
+  <div class="nav__sheet" id="nav-sheet" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="m-icon nav__close" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="u-sr">Close menu</span></button>
+    <ul data-8b-items=":scope > li">
+      <li><a class="m-link-2" href="#collections">Work</a></li>
+      <li><a class="m-link-2" href="#index">Path</a></li>
+      <li><a class="m-link-2" href="#voice">Research</a></li>
+      <li><a class="m-link-2" href="#palette">Toolkit</a></li>
+      <li><a class="m-link-2" href="#contact">Contact</a></li>
+    </ul>
+    <p class="m-text-4">Architectural Designer · Assoc. AIA</p>
+  </div>
+</header>
+
+<main>
+<!-- opening: a giant two-line name with a drawing panel, grid bubbles, a CAD crosshair and corner captions, then a statement over a word row and two stacked plates (animation: scene:opening) -->
+<section id="opening" data-8b-section="opening">
+  <div class="hero">
+    <div class="hero__stage">
+      <div class="hero__grid" aria-hidden="true"><i></i><i></i><i></i><i></i><b class="m-bubble">A</b><b class="m-bubble">B</b><b class="m-bubble">1</b><b class="m-bubble">2</b></div>
+      <div class="hero__intro">
+        <div class="hero__thumb" data-loop><img src="plates/thumb.svg" alt="Diagrid study in black line on timber yellow" width="300" height="300"></div>
+        <p class="m-text-4">BIM &amp; Computational<br>Design Specialist</p>
+      </div>
+      <div class="hero__aside">
+        <p class="m-text-5">MIT M.Arch ’24 alumna and PhD candidate at The Bartlett, UCL, bridging applied architectural research and practical Revit delivery.</p>
+        <a class="m-btn" href="#collections"><span class="m-btn__label">See selected work</span></a>
+      </div>
+      <p class="hero__kicker m-text-4">Architectural Designer · Assoc. AIA</p>
+      <div class="hero__type hero__type--fill">
+        <h1 class="hero__title m-text-2"><span class="hero__rise"><span class="hero__line" data-line="1" style="--len:6">Fatima</span> <span class="hero__line" data-line="2" style="--len:5">Aliyu</span></span></h1>
+      </div>
+      <figure class="hero__panel">
+        <div class="hero__shade"></div>
+        <div class="hero__frame"><img class="hero__img" data-loop src="plates/hero.svg" alt="Elevation drawing of a parametric timber fin facade on blueprint blue" width="800" height="1200" fetchpriority="high"></div>
+      </figure>
+      <div class="hero__ghost" aria-hidden="true">
+        <div class="hero__type"><p class="hero__title m-text-2"><span class="hero__rise"><span class="hero__line" data-line="1" style="--len:6">Fatima</span> <span class="hero__line" data-line="2" style="--len:5">Aliyu</span></span></p></div>
+      </div>
+      <p class="hero__corner hero__corner--l m-text-4">Parametric families.<br>Automated pipelines.</p>
+      <p class="hero__corner hero__corner--r m-text-4"># Nigeria · London<br>(PhD 2027)</p>
+      <div class="hero__cad" aria-hidden="true"><i></i><i></i><span class="hero__xy m-text-4"></span></div>
+    </div>
+  </div>
+  <div class="about">
+    <div class="about__frame" aria-hidden="true"></div>
+    <h2 class="about__statement m-text-3" data-8b-split="words">I build the parametric families, automated pipelines and coordinated documents that carry research into real buildings.</h2>
+    <div class="about__middle">
+      <div class="about__row" aria-hidden="true"><span class="about__track m-text-2" style="--len:15"># Model # Build</span><span class="about__lens"><span class="about__track m-text-2" style="--len:15"># Model # Build</span></span></div>
+      <div class="about__stack">
+        <figure class="about__card about__card--back m-photo"><img src="plates/about-plan.svg" alt="Floor plan with a column grid, rooms and door swings in white on terracotta" width="600" height="750" loading="lazy"></figure>
+        <figure class="about__card about__card--front m-photo"><img src="plates/about-stack.svg" alt="Axonometric of stacked floor plates with one timber-coloured level" width="600" height="750" loading="lazy"></figure>
+      </div>
+    </div>
+    <p class="about__note m-text-5">Specializing in BIM management, parametric Revit workflows and computational design technology: custom families, Dynamo and Rhino.Inside.Revit pipelines, and construction documentation across complex, multidisciplinary projects.</p>
+  </div>
+</section>
+
+<!-- work: a statement and four projects, dealt from a pile behind a giant word; each opens a drawing sheet (animation: scene:deal) -->
+<section id="collections" data-8b-section="collections">
+  <div class="col__head">
+    <p class="col__cap m-text-4">Selected work<br>2023 – 2027</p>
+    <h2 class="col__statement m-text-3" data-8b-motion="fill" data-8b-split="words">Four projects where computational geometry meets construction documents, from a mass timber thesis to a live healthcare model.</h2>
+  </div>
+  <div class="col__stage">
+    <p class="col__word m-text-2" aria-hidden="true" style="--len:8">Projects</p>
+    <ul class="col__looks" data-8b-items=":scope > li">
+      <li class="col__look" style="--collections-li-col-look-rotate-4-from: -9deg; ">
+        <figure class="col__photo m-photo"><span class="col__no m-text-4">A-101</span><img src="plates/work-thesis.svg" alt="Field of adaptive louvres rotating around an attractor point, on timber yellow" width="600" height="750" loading="lazy"></figure>
+        <div class="col__meta"><h3 class="m-text-4">Parametric Tectonics</h3><p class="m-text-8">M.Arch thesis · MIT · 2024</p></div>
+        <button class="col__open m-btn-2" type="button" data-sheet="sheet-thesis"><span class="m-btn-2__label">Open sheet</span></button>
+      </li>
+      <li class="col__look" style="--collections-li-col-look-rotate-4-from: 6deg; ">
+        <figure class="col__photo m-photo"><span class="col__no m-text-4">A-102</span><img src="plates/work-health.svg" alt="White floor plan of clinical rooms on a column grid, on blueprint blue" width="600" height="750" loading="lazy"></figure>
+        <div class="col__meta"><h3 class="m-text-4">Healthcare &amp; life sciences</h3><p class="m-text-8">240,000 sq ft · Boston · 2023–24</p></div>
+        <button class="col__open m-btn-2" type="button" data-sheet="sheet-health"><span class="m-btn-2__label">Open sheet</span></button>
+      </li>
+      <li class="col__look" style="--collections-li-col-look-rotate-4-from: -4deg; ">
+        <figure class="col__photo m-photo"><span class="col__no m-text-4">A-103</span><img src="plates/work-carbon.svg" alt="Stacked bar chart of embodied carbon per assembly, on black" width="600" height="750" loading="lazy"></figure>
+        <div class="col__meta"><h3 class="m-text-4">Embodied carbon tools</h3><p class="m-text-8">Open source · UCL · 2024–</p></div>
+        <button class="col__open m-btn-2" type="button" data-sheet="sheet-carbon"><span class="m-btn-2__label">Open sheet</span></button>
+      </li>
+      <li class="col__look" style="--collections-li-col-look-rotate-4-from: 10deg; ">
+        <figure class="col__photo m-photo"><span class="col__no m-text-4">A-104</span><img src="plates/work-lca.svg" alt="Node graph of linked components, a visual script, on concrete grey" width="600" height="750" loading="lazy"></figure>
+        <div class="col__meta"><h3 class="m-text-4">BIM–LCA interoperability</h3><p class="m-text-8">PhD research · UCL · 2027</p></div>
+        <button class="col__open m-btn-2" type="button" data-sheet="sheet-lca"><span class="m-btn-2__label">Open sheet</span></button>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- path: education and practice as four staggered rows with a tilted plate that follows the active row (animation: scene:index) -->
+<section id="index" data-8b-section="index">
+  <div class="idx__side">
+    <p class="m-text-4">Path</p>
+    <p class="m-badge">Assoc. AIA</p>
+  </div>
+  <div class="idx__body">
+  <ol class="idx__rows" data-8b-items=":scope > li">
+    <li class="idx__row is-active"><a class="idx__link m-link-2" href="#faq">The Bartlett<sup class="idx__count m-text-4">2024–27</sup></a><span class="idx__role m-text-4">PhD candidate &amp; teaching assistant · London</span></li>
+    <li class="idx__row"><a class="idx__link m-link-2" href="#arrivals">MIT<sup class="idx__count m-text-4">2024</sup></a><span class="idx__role m-text-4">Master of Architecture · Cambridge, MA</span></li>
+    <li class="idx__row"><a class="idx__link m-link-2" href="#studio">NBBJ / Perkins&amp;Will<sup class="idx__count m-text-4">2023–24</sup></a><span class="idx__role m-text-4">Architectural design &amp; BIM intern · Boston</span></li>
+    <li class="idx__row"><a class="idx__link m-link-2" href="#faq">Ahmadu Bello<sup class="idx__count m-text-4">2020</sup></a><span class="idx__role m-text-4">B.Sc. Architecture · Zaria, Nigeria</span></li>
+  </ol>
+  <div class="idx__preview" aria-hidden="true" data-8b-items=":scope > figure">
+    <figure class="idx__shot m-photo"><img src="plates/place-bartlett.svg" alt="" width="600" height="750" loading="lazy"></figure>
+    <figure class="idx__shot m-photo"><img src="plates/place-mit.svg" alt="" width="600" height="750" loading="lazy"></figure>
+    <figure class="idx__shot m-photo"><img src="plates/place-boston.svg" alt="" width="600" height="750" loading="lazy"></figure>
+    <figure class="idx__shot m-photo"><img src="plates/place-zaria.svg" alt="" width="600" height="750" loading="lazy"></figure>
+  </div>
+  </div>
+</section>
+
+<!-- research: the doctoral research question beside a wireframe plate and a slowly turning north arrow -->
+<section id="voice" data-8b-section="voice">
+  <div class="voice__media">
+    <figure class="voice__photo m-photo" data-8b-motion="drop" style="--drop-rotate-to: 0deg" data-8b-enter="92%"><img src="plates/research.svg" alt="Wireframe of a doubly curved parametric surface in black line on glass blue" width="800" height="800" loading="lazy"><div class="voice__model" aria-hidden="true"></div><span class="voice__hint m-text-4" aria-hidden="true">Drag to turn</span></figure>
+    <svg class="voice__north" data-loop viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M32 6 40 34H24z" fill="currentColor"/><path d="M32 58 24 34h16z" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="32" y="5" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" dy="-1">N</text></svg>
+  </div>
+  <div class="voice__quote">
+    <p class="voice__who m-text-4">Doctoral research · The Bartlett, UCL</p>
+    <p class="m-text-7" data-8b-motion="fill" data-8b-split="words">Automated BIM interoperability and parametric life-cycle assessment: workflows that link computational geometry directly to Revit construction assemblies.</p>
+    <p class="m-text-5">Alongside it, open-source Rhino.Inside.Revit and Python tools that automate embodied carbon calculations and material quantity takeoffs inside active Revit models, and peer-reviewed research co-authored and presented at ACADIA and CAADRIA.</p>
+  </div>
+</section>
+
+<!-- thesis: a wide mass timber axonometric cut into strips, a giant title and a sheet arrow, with the thesis line below (animation: scene:shutter) -->
+<section id="arrivals" data-8b-section="arrivals">
+  <div class="arr__stage">
+    <figure class="arr__photo"><img src="plates/mass-timber.svg" alt="Axonometric of a four-storey mass timber post and beam frame on blueprint blue" width="1600" height="1000" loading="lazy"></figure>
+    <a class="arr__shop m-icon" href="#collections" data-sheet="sheet-thesis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="u-sr">Open the thesis sheet</span></a>
+    <h2 class="arr__title m-text-2" style="--len:11">Mass timber</h2>
+  </div>
+  <div class="arr__foot">
+    <p class="m-text-5"><strong>Parametric Tectonics</strong>, M.Arch thesis, MIT 2024: data-driven BIM workflows for adaptive mass timber envelopes, with an automated Rhino.Inside.Revit pipeline that integrates structural optimization and fabrication schedules.</p>
+    <a class="m-link" href="#collections" data-sheet="sheet-thesis">Open the thesis sheet</a>
+  </div>
+</section>
+
+<!-- toolkit: five full-width material bands that stack like building layers, each naming a discipline and its tools (animation: scene:bands) -->
+<section id="palette" data-8b-section="palette">
+  <header class="pal__head">
+    <h2 class="m-text-3">Practice in five layers</h2>
+    <p class="m-text-5">Like a building section, each layer bears on the one below it: coordinated models, scripted workflows, analysis, delivery standards and the research that changes how they are made.</p>
+  </header>
+  <ol class="pal__bands" data-8b-items=":scope > li" data-8b-fixed="5">
+    <li class="pal__band"><p class="pal__tag m-text-4"><span>01 · BIM &amp; coordination</span><span>Terracotta</span></p><h3 class="pal__name m-text-6">Coordinate</h3><p class="pal__use m-text">Autodesk Revit: architecture, parametric families, worksharing, schedules, phases and design options. Navisworks Manage, Autodesk Construction Cloud / BIM 360 and Bluebeam Revu.</p></li>
+    <li class="pal__band"><p class="pal__tag m-text-4"><span>02 · Computational &amp; algorithmic BIM</span><span>Timber</span></p><h3 class="pal__name m-text-6">Compute</h3><p class="pal__use m-text">Rhino.Inside.Revit, Dynamo, Grasshopper and Rhino 3D, scripted in Python and in C# against the Revit API.</p></li>
+    <li class="pal__band"><p class="pal__tag m-text-4"><span>03 · Simulation &amp; visualization</span><span>Blueprint</span></p><h3 class="pal__name m-text-6">Simulate</h3><p class="pal__use m-text">ClimateStudio and Ladybug Tools for environmental analysis; Enscape, V-Ray and Adobe InDesign, Illustrator and Photoshop to present it.</p></li>
+    <li class="pal__band"><p class="pal__tag m-text-4"><span>04 · US standards &amp; delivery</span><span>Concrete</span></p><h3 class="pal__name m-text-6">Deliver</h3><p class="pal__use m-text">AIA BIM Execution Plans, LOD 100–400, IBC and ADA code coordination, construction documents, RFIs and submittals.</p></li>
+    <li class="pal__band"><p class="pal__tag m-text-4"><span>05 · Research &amp; teaching</span><span>Glass</span></p><h3 class="pal__name m-text-6">Research</h3><p class="pal__use m-text">Peer-reviewed computational BIM research at ACADIA and CAADRIA, and M.Arch studio mentoring at The Bartlett.</p></li>
+  </ol>
+</section>
+
+<!-- practice: a clash-detection plate beside a statement and three facts on hairlines -->
+<section id="studio" data-8b-section="studio">
+  <figure class="studio__photo m-photo" data-8b-motion="drop" style="--drop-rotate-to: -2deg" data-8b-enter="92%"><img src="plates/practice.svg" alt="Clash diagram: black structural beams crossed by blue ducts and red pipes, with clash markers" width="1000" height="800" loading="lazy"></figure>
+  <div class="studio__text">
+    <p class="m-text-4">Practice · NBBJ / Perkins&amp;Will · Boston</p>
+    <h2 class="studio__title m-text-7" data-8b-motion="fill" data-8b-split="words">Central Revit models carried from schematic design through design development for a 240,000 sq ft healthcare and life sciences facility.</h2>
+    <p class="m-text">As Architectural Design &amp; BIM Intern from August 2023 to June 2024, I developed and maintained the central architectural model and the standards that kept it consistent.</p>
+    <ul class="studio__facts" data-8b-items=":scope > li">
+      <li class="studio__fact"><span class="studio__rule" data-8b-motion="rule" data-8b-enter="94%"></span><h3 class="studio__num">35+</h3><p class="m-text-5">Custom parametric Revit families, view templates and Dynamo scripts that standardized room data sheets and automated door and window schedules.</p></li>
+      <li class="studio__fact"><span class="studio__rule" data-8b-motion="rule" data-8b-enter="94%"></span><h3 class="studio__num">30%</h3><p class="m-text-5">Less time spent setting up documentation, once the schedules ran themselves.</p></li>
+      <li class="studio__fact"><span class="studio__rule" data-8b-motion="rule" data-8b-enter="94%"></span><h3 class="studio__num">Weekly</h3><p class="m-text-5">Multidisciplinary clash detection reviews with structural and MEP engineers in Navisworks and Autodesk Construction Cloud.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- studies: a heading and six square study plates that float up from different depths around it (animation: scene:notebook) -->
+<section id="notebook" data-8b-section="notebook">
+  <h2 class="nb__title m-text-2"><span class="nb__line" style="--len:7">Process</span> <span class="nb__line" style="--len:7">Studies</span></h2>
+  <p class="nb__note m-text-5">Attractor fields, solar paths, isovists and panel rationalization: the small studies that sit behind the bigger models.</p>
+  <div class="nb__models" aria-hidden="true"></div>
+  <ul class="nb__shots" data-8b-items=":scope > li" data-8b-fixed="6">
+    <li class="nb__shot" style="--notebook-depth: 1.4; --notebook-scale-from: 1.04; --notebook-rotate-from: -16.8deg"><figure class="m-photo"><img src="plates/study-contour.svg" alt="Contour study in black line on timber yellow" width="600" height="600" loading="lazy"></figure></li>
+    <li class="nb__shot" style="--notebook-depth: 0.6; --notebook-scale-from: 0.76; --notebook-rotate-from: 7.2deg"><figure class="m-photo"><img src="plates/study-attractor.svg" alt="Grid of white circles scaled by distance to an attractor point, on black" width="600" height="600" loading="lazy"></figure></li>
+    <li class="nb__shot" style="--notebook-depth: 1; --notebook-scale-from: 0.9; --notebook-rotate-from: -12deg"><figure class="m-photo"><img src="plates/study-sunpath.svg" alt="Sun path diagram with red solar arcs on glass blue" width="600" height="600" loading="lazy"></figure></li>
+    <li class="nb__shot" style="--notebook-depth: 1.7; --notebook-scale-from: 1.145; --notebook-rotate-from: 20.4deg"><figure class="m-photo"><img src="plates/study-hex.svg" alt="Hexagonal facade panels shrinking toward a point, in white on terracotta" width="600" height="600" loading="lazy"></figure></li>
+    <li class="nb__shot" style="--notebook-depth: 0.5; --notebook-scale-from: 0.725; --notebook-rotate-from: -6deg"><figure class="m-photo"><img src="plates/study-isovist.svg" alt="Isovist: blue sight lines from one point blocked by black walls, on concrete grey" width="600" height="600" loading="lazy"></figure></li>
+    <li class="nb__shot" style="--notebook-depth: 0.8; --notebook-scale-from: 0.83; --notebook-rotate-from: 9.6deg"><figure class="m-photo"><img src="plates/study-surface.svg" alt="White wireframe of a wave surface on blueprint blue" width="600" height="600" loading="lazy"></figure></li>
+  </ul>
+</section>
+
+<!-- in detail: education, research, thesis, teaching and standards as native details beside a heading and a contact link -->
+<section id="faq" data-8b-section="faq">
+  <div class="faq__side">
+    <h2 class="m-text-7">In detail</h2>
+    <p class="m-text-5">Education, research, teaching and the standards I work to, in full.</p>
+    <a class="m-link" href="#contact">Get in touch</a>
+  </div>
+  <div class="faq__list" data-8b-items=":scope > details">
+    <details class="faq__item" open><summary><span class="faq__rule" data-8b-motion="rule" data-8b-enter="94%"></span>Education</summary><div class="faq__answer m-text"><p><strong>PhD in Architectural Computation &amp; Design Technology</strong><br>The Bartlett School of Architecture, University College London · London, UK · expected 2027</p><p><strong>Master of Architecture (M.Arch)</strong><br>Massachusetts Institute of Technology · Cambridge, MA · May 2024</p><p><strong>Bachelor of Science (B.Sc.) in Architecture</strong><br>Ahmadu Bello University · Zaria, Nigeria · 2020</p></div></details>
+    <details class="faq__item"><summary><span class="faq__rule" data-8b-motion="rule" data-8b-enter="94%"></span>Doctoral research</summary><div class="faq__answer m-text"><p>Automated BIM interoperability and parametric life-cycle assessment (LCA) workflows linking computational geometry directly to Revit construction assemblies.</p><p>As Doctoral Researcher since September 2024, I am developing open-source Rhino.Inside.Revit and Python tools that automate embodied carbon calculations and material quantity takeoffs inside active Revit models.</p></div></details>
+    <details class="faq__item"><summary><span class="faq__rule" data-8b-motion="rule" data-8b-enter="94%"></span>M.Arch thesis</summary><div class="faq__answer m-text"><p><strong>Parametric Tectonics: Data-Driven BIM Workflows for Adaptive Mass Timber Envelopes.</strong> An automated Rhino.Inside.Revit pipeline integrating structural optimization and fabrication schedules.</p></div></details>
+    <details class="faq__item"><summary><span class="faq__rule" data-8b-motion="rule" data-8b-enter="94%"></span>Teaching and publications</summary><div class="faq__answer m-text"><p>As Postgraduate Teaching Assistant at The Bartlett, I mentor M.Arch graduate design studios on parametric facade rationalization, Revit worksharing standards and environmental simulation workflows.</p><p>I have co-authored and presented peer-reviewed computational BIM research at the ACADIA and CAADRIA annual conferences.</p></div></details>
+    <details class="faq__item"><summary><span class="faq__rule" data-8b-motion="rule" data-8b-enter="94%"></span>Standards and delivery</summary><div class="faq__answer m-text"><p>AIA BIM Execution Plans (BEP), LOD 100–400 standards, IBC and ADA code coordination, construction documents (CDs), RFIs and submittals.</p></div></details>
+  </div>
+</section>
+
+<!-- contact: two location rows lit in turn by a black bar, and a message form that opens the visitor's mail app (animation: scene:stores) -->
+<section id="contact" data-8b-section="contact">
+  <h2 class="ct__title m-text-3">Let’s coordinate the next model, or simply say hello</h2>
+  <ol class="ct__stores" data-8b-items=":scope > li">
+    <li class="ct__store"><h3 class="ct__city m-text-6">Nigeria</h3><p class="ct__addr m-text-5">Home base<br>Architectural design, BIM and computation</p><a class="m-link" href="mailto:fatimaaliyu3593@gmail.com">Email Fatima</a></li>
+    <li class="ct__store"><h3 class="ct__city m-text-6">London</h3><p class="ct__addr m-text-5">The Bartlett School of Architecture, UCL<br>PhD candidate, expected 2027</p><a class="m-link" href="mailto:fatimaaliyu3593@gmail.com">fatimaaliyu3593@gmail.com</a></li>
+  </ol>
+  <form class="ct__form" action="mailto:fatimaaliyu3593@gmail.com" method="post" enctype="text/plain" data-to="fatimaaliyu3593@gmail.com" data-sent="Your mail app should open with the message ready to send. If it doesn't, write to fatimaaliyu3593@gmail.com.">
+    <label class="m-field"><span class="m-field__label">Name</span><input class="m-field__input" type="text" name="name" autocomplete="name" required></label>
+    <label class="m-field"><span class="m-field__label">Email</span><input class="m-field__input" type="email" name="email" autocomplete="email" required></label>
+    <label class="m-field"><span class="m-field__label">Message</span><textarea class="m-field__input" name="message" rows="3" required></textarea></label>
+    <button class="m-btn" type="submit"><span class="m-btn__label">Send message</span></button>
+    <p class="ct__status m-text-5" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<!-- project sheets: one drawing sheet per project, with a plate, notes and a title block -->
+<dialog class="dwg" id="sheet-thesis" aria-labelledby="sheet-thesis-title">
+  <div class="dwg__grid">
+    <div class="dwg__main">
+      <figure class="dwg__plate m-photo"><img src="plates/mass-timber.svg" alt="Axonometric of a mass timber post and beam frame" width="1600" height="1000" loading="lazy"></figure>
+      <h2 class="dwg__title m-text-7" id="sheet-thesis-title">Parametric Tectonics: data-driven BIM workflows for adaptive mass timber envelopes</h2>
+      <ul class="dwg__list m-text">
+        <li>An automated Rhino.Inside.Revit pipeline that carries envelope geometry from Grasshopper into native Revit elements.</li>
+        <li>Structural optimization integrated into the same pipeline as the design model.</li>
+        <li>Fabrication schedules generated from the model rather than drawn after it.</li>
+      </ul>
+    </div>
+    <div class="dwg__block">
+      <div class="dwg__cell dwg__cell--top"><span class="m-text-4">Project sheet</span><button class="m-icon dwg__close" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="u-sr">Close sheet</span></button></div>
+      <div class="dwg__cell"><span class="m-text-4">Type</span><span>M.Arch thesis</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Institution</span><span>Massachusetts Institute of Technology</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Location</span><span>Cambridge, MA</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Date</span><span>May 2024</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Tools</span><span>Rhino.Inside.Revit, Grasshopper, Revit</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Drawn by</span><span>Fatima Aliyu</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Sheet</span><span class="dwg__no">A-101</span></div>
+    </div>
+  </div>
+</dialog>
+<dialog class="dwg" id="sheet-health" aria-labelledby="sheet-health-title">
+  <div class="dwg__grid">
+    <div class="dwg__main">
+      <figure class="dwg__plate m-photo"><img src="plates/practice.svg" alt="Clash diagram of beams, ducts and pipes with clash markers" width="1000" height="800" loading="lazy"></figure>
+      <h2 class="dwg__title m-text-7" id="sheet-health-title">A 240,000 sq ft healthcare and life sciences facility, modelled from SD through DD</h2>
+      <ul class="dwg__list m-text">
+        <li>Developed and maintained the central Revit architectural model from Schematic Design through Design Development.</li>
+        <li>Built 35+ custom parametric Revit families, view templates and Dynamo scripts to standardize room data sheets and automate door and window schedules, cutting documentation setup time by 30%.</li>
+        <li>Took part in weekly multidisciplinary clash detection reviews with structural and MEP engineers in Navisworks and Autodesk Construction Cloud.</li>
+      </ul>
+    </div>
+    <div class="dwg__block">
+      <div class="dwg__cell dwg__cell--top"><span class="m-text-4">Project sheet</span><button class="m-icon dwg__close" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="u-sr">Close sheet</span></button></div>
+      <div class="dwg__cell"><span class="m-text-4">Type</span><span>Practice</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Office</span><span>NBBJ / Perkins&amp;Will</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Location</span><span>Boston, MA</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Date</span><span>August 2023 – June 2024</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Role</span><span>Architectural Design &amp; BIM Intern</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Tools</span><span>Revit, Dynamo, Navisworks Manage, ACC</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Sheet</span><span class="dwg__no">A-102</span></div>
+    </div>
+  </div>
+</dialog>
+<dialog class="dwg" id="sheet-carbon" aria-labelledby="sheet-carbon-title">
+  <div class="dwg__grid">
+    <div class="dwg__main">
+      <figure class="dwg__plate m-photo"><img src="plates/work-carbon.svg" alt="Stacked bar chart of embodied carbon per assembly" width="600" height="750" loading="lazy"></figure>
+      <h2 class="dwg__title m-text-7" id="sheet-carbon-title">Open-source tools for embodied carbon inside live Revit models</h2>
+      <ul class="dwg__list m-text">
+        <li>Rhino.Inside.Revit and Python tools that automate embodied carbon calculations.</li>
+        <li>Material quantity takeoffs computed inside active Revit models, not exported after the fact.</li>
+        <li>Developed as part of doctoral research at The Bartlett, UCL.</li>
+      </ul>
+    </div>
+    <div class="dwg__block">
+      <div class="dwg__cell dwg__cell--top"><span class="m-text-4">Project sheet</span><button class="m-icon dwg__close" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="u-sr">Close sheet</span></button></div>
+      <div class="dwg__cell"><span class="m-text-4">Type</span><span>Open-source research tools</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Institution</span><span>The Bartlett, UCL</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Location</span><span>London, UK</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Date</span><span>September 2024 – present</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Tools</span><span>Rhino.Inside.Revit, Python, Revit</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Drawn by</span><span>Fatima Aliyu</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Sheet</span><span class="dwg__no">A-103</span></div>
+    </div>
+  </div>
+</dialog>
+<dialog class="dwg" id="sheet-lca" aria-labelledby="sheet-lca-title">
+  <div class="dwg__grid">
+    <div class="dwg__main">
+      <figure class="dwg__plate m-photo"><img src="plates/work-lca.svg" alt="Node graph of linked components" width="600" height="750" loading="lazy"></figure>
+      <h2 class="dwg__title m-text-7" id="sheet-lca-title">Automated BIM interoperability and parametric life-cycle assessment</h2>
+      <ul class="dwg__list m-text">
+        <li>Workflows linking computational geometry directly to Revit construction assemblies.</li>
+        <li>Parametric LCA that updates with the design instead of after it.</li>
+        <li>Computational BIM research co-authored and presented at the ACADIA and CAADRIA annual conferences.</li>
+      </ul>
+    </div>
+    <div class="dwg__block">
+      <div class="dwg__cell dwg__cell--top"><span class="m-text-4">Project sheet</span><button class="m-icon dwg__close" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="u-sr">Close sheet</span></button></div>
+      <div class="dwg__cell"><span class="m-text-4">Type</span><span>PhD research</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Programme</span><span>Architectural Computation &amp; Design Technology</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Institution</span><span>The Bartlett, UCL · London</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Date</span><span>2024 – expected 2027</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Tools</span><span>Rhino.Inside.Revit, Python, C# (Revit API)</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Drawn by</span><span>Fatima Aliyu</span></div>
+      <div class="dwg__cell"><span class="m-text-4">Sheet</span><span class="dwg__no">A-104</span></div>
+    </div>
+  </div>
+</dialog>
+
+<!-- footer: a contact line, three link columns, a hairline, a large name mark, copyright with the Design: 8B credit -->
+<footer id="footer" data-8b-section="footer">
+  <div class="ft__top">
+    <div class="ft__news">
+      <h2 class="m-text-7">Have a model that should build itself? Write to me.</h2>
+      <a class="m-btn-2" href="mailto:fatimaaliyu3593@gmail.com"><span class="m-btn-2__label">fatimaaliyu3593@gmail.com</span></a>
+    </div>
+    <nav class="ft__cols" aria-label="Footer">
+      <ul data-8b-items=":scope > li">
+        <li><a class="m-link" href="#collections">Work</a></li>
+        <li><a class="m-link" href="#index">Path</a></li>
+        <li><a class="m-link" href="#voice">Research</a></li>
+        <li><a class="m-link" href="#arrivals">Thesis</a></li>
+      </ul>
+      <ul data-8b-items=":scope > li">
+        <li><a class="m-link" href="#palette">Toolkit</a></li>
+        <li><a class="m-link" href="#studio">Practice</a></li>
+        <li><a class="m-link" href="#notebook">Studies</a></li>
+        <li><a class="m-link" href="#faq">In detail</a></li>
+      </ul>
+      <ul data-8b-items=":scope > li">
+        <li><a class="m-link" href="mailto:fatimaaliyu3593@gmail.com">Email</a></li>
+        <li><a class="m-link" href="#contact">Nigeria · London</a></li>
+      </ul>
+    </nav>
+  </div>
+  <span class="ft__rule" data-8b-motion="rule" data-8b-enter="94%"></span>
+  <p class="ft__mark m-text-2" aria-hidden="true" style="--len:5">Aliyu</p>
+  <div class="ft__legal">
+    <p class="m-text-8">© 2026 Fatima Aliyu, Assoc. AIA · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+    <p class="m-text-8">Architectural Designer · BIM &amp; Computational Design</p>
+  </div>
+</footer>
+
+<script data-8b-part="section-script:nav">
+(() => {
+  const nav = document.getElementById('nav');
+  const menu = nav.querySelector('.nav__menu');
+  const sheet = nav.querySelector('.nav__sheet');
+  const close = nav.querySelector('.nav__close');
+  let last = scrollY;
+  addEventListener('scroll', () => {
+    const y = scrollY;
+    if (y > last + 2 && y > 160) nav.classList.add('is-hidden');
+    else if (y < last - 2 || y <= 160) nav.classList.remove('is-hidden');
+    last = y;
+  }, { passive: true });
+  const setOpen = open => {
+    sheet.classList.toggle('is-open', open);
+    menu.setAttribute('aria-expanded', String(open));
+    if (open) { window.motionKit?.wheel?.stop(); close.focus(); } else { window.motionKit?.wheel?.start(); menu.focus(); }
+  };
+  menu.addEventListener('click', () => setOpen(true));
+  close.addEventListener('click', () => setOpen(false));
+  sheet.addEventListener('click', event => { if (event.target.closest('a')) setOpen(false); });
+  addEventListener('keydown', event => { if (event.key === 'Escape' && sheet.classList.contains('is-open')) setOpen(false); });
+})();
+</script>
+<script data-8b-part="section-script:cad">
+(() => {
+  const stage = document.querySelector('#opening .hero__stage');
+  const cad = stage?.querySelector('.hero__cad');
+  if (!cad || !matchMedia('(pointer: fine)').matches) return;
+  const out = cad.querySelector('.hero__xy');
+  const pad = n => String(Math.max(0, Math.round(n * 10))).padStart(5, '0');
+  stage.addEventListener('pointermove', event => {
+    const box = stage.getBoundingClientRect(), x = event.clientX - box.left, y = event.clientY - box.top;
+    cad.style.setProperty('--x', `${x}px`);
+    cad.style.setProperty('--y', `${y}px`);
+    out.textContent = `X ${pad(x)}  Y ${pad(box.height - y)}`;
+    cad.classList.add('is-on');
+  });
+  stage.addEventListener('pointerleave', () => cad.classList.remove('is-on'));
+})();
+</script>
+<script data-8b-part="section-script:sheets">
+(() => {
+  document.querySelectorAll('[data-sheet]').forEach(trigger => trigger.addEventListener('click', event => {
+    const sheet = document.getElementById(trigger.dataset.sheet);
+    if (!sheet?.showModal) return;
+    event.preventDefault();
+    sheet.showModal();
+    window.motionKit?.wheel?.stop();
+  }));
+  document.querySelectorAll('dialog.dwg').forEach(sheet => {
+    sheet.querySelector('.dwg__close')?.addEventListener('click', () => sheet.close());
+    sheet.addEventListener('click', event => { if (event.target === sheet) sheet.close(); });
+    sheet.addEventListener('close', () => window.motionKit?.wheel?.start());
+  });
+})();
+</script>
+<script data-8b-part="scene-script:models">
+(() => {
+  const shelf = document.querySelector('#notebook .nb__models');
+  const lab = document.querySelector('#voice .voice__model');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const gl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch { return false; } })();
+  if (!gl || (!shelf && !lab)) return;
+  let loading;
+  const load = () => loading ??= new Promise((resolve, reject) => {
+    if (window.THREE) return resolve(window.THREE);
+    const script = document.createElement('script');
+    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    script.onload = () => resolve(window.THREE);
+    script.onerror = reject;
+    document.head.append(script);
+  });
+  const when = (el, build) => {
+    if (!el) return;
+    const io = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      io.disconnect();
+      load().then(T => build(T, el)).catch(error => console.warn('[models] 3D stays off', error));
+    }, { rootMargin: '600px 0px' });
+    io.observe(el);
+  };
+  const token = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+  // one renderer per element; renders only while the element is on screen, once with reduced motion
+  const stage = (T, el, fov) => {
+    const renderer = new T.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    el.append(renderer.domElement);
+    const scene = new T.Scene();
+    const camera = new T.PerspectiveCamera(fov, 1, .1, 100);
+    camera.position.set(0, 0, 20);
+    scene.add(new T.HemisphereLight(0xffffff, 0x6f6a62, .78));
+    const sun = new T.DirectionalLight(0xffffff, .62);
+    sun.position.set(6, 10, 8);
+    scene.add(sun);
+    const s = { scene, camera, view: { vw: 1, vh: 1 }, tick() {}, layout() {} };
+    let on = false, raf = 0, last = 0;
+    const frame = now => {
+      const t = now / 1000, dt = last ? Math.min(.05, t - last) : 0;
+      last = t;
+      s.tick(t, dt);
+      renderer.render(scene, camera);
+      if (on && !still) raf = requestAnimationFrame(frame); else last = 0;
+    };
+    s.draw = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); };
+    s.resize = () => {
+      const w = el.clientWidth, h = el.clientHeight;
+      if (!w || !h) return;
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      s.view.vh = 2 * Math.tan(T.MathUtils.degToRad(fov / 2)) * camera.position.z;
+      s.view.vw = s.view.vh * w / h;
+      s.layout();
+      if (on) s.draw();
+    };
+    new ResizeObserver(() => s.resize()).observe(el);
+    new IntersectionObserver(entries => { on = entries[0].isIntersecting; if (on) s.draw(); else cancelAnimationFrame(raf); }).observe(el);
+    return s;
+  };
+
+  // architectural models: white card, one material colour, ink edges
+  const models = T => {
+    const ink = new T.LineBasicMaterial({ color: token('--color-2'), transparent: true, opacity: .55 });
+    const fine = new T.LineBasicMaterial({ color: token('--color-2'), transparent: true, opacity: .22 });
+    const paint = (name, extra = {}) => new T.MeshStandardMaterial({ color: token(name), roughness: .9, metalness: 0, flatShading: true, ...extra });
+    const card = paint('--color-1'), terra = paint('--color-8'), timber = paint('--color-9'), blue = paint('--color-10');
+    const glass = paint('--color-12', { transparent: true, opacity: .55, side: T.DoubleSide });
+    const part = (geometry, material, x = 0, y = 0, z = 0, angle = 20) => {
+      const group = new T.Group();
+      group.add(new T.Mesh(geometry, material));
+      if (angle != null) group.add(new T.LineSegments(new T.EdgesGeometry(geometry, angle), ink));
+      group.position.set(x, y, z);
+      return group;
+    };
+    return {
+      tower() {
+        const g = new T.Group(), slab = new T.BoxGeometry(2, .08, 1.3);
+        for (let i = 0; i < 15; i++) { const p = part(slab, card, 0, i * .22 - 1.55, 0); p.rotation.y = i * .1; g.add(p); }
+        g.add(part(new T.BoxGeometry(.46, 3.4, .46), terra));
+        return g;
+      },
+      frame() {
+        const g = new T.Group();
+        const post = new T.BoxGeometry(.11, 1, .11), beamX = new T.BoxGeometry(3.1, .1, .1), beamZ = new T.BoxGeometry(.1, .1, 2.1), floor = new T.BoxGeometry(3.2, .05, 2.2);
+        g.add(part(floor, card, 0, -1.6, 0));
+        for (let k = 0; k < 3; k++) {
+          const y = k * 1.05 - 1.6;
+          for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) g.add(part(post, timber, i - 1.5, y + .5, j - 1, null));
+          for (let j = 0; j < 3; j++) g.add(part(beamX, timber, 0, y + 1, j - 1, null));
+          for (let i = 0; i < 4; i++) g.add(part(beamZ, timber, i - 1.5, y + 1, 0, null));
+          g.add(part(floor, glass, 0, y + 1.07, 0));
+        }
+        return g;
+      },
+      hypar() {
+        const geo = new T.PlaneGeometry(3, 3, 14, 14), pos = geo.attributes.position;
+        for (let i = 0; i < pos.count; i++) pos.setZ(i, pos.getX(i) * pos.getY(i) * .42);
+        geo.computeVertexNormals();
+        const g = new T.Group();
+        g.add(new T.Mesh(geo, paint('--color-8', { side: T.DoubleSide })), new T.LineSegments(new T.WireframeGeometry(geo), fine));
+        g.rotation.x = -1.1;
+        return g;
+      },
+      dome() { return part(new T.IcosahedronGeometry(1.6, 1), glass, 0, 0, 0, 1); },
+      louvres() {
+        const g = new T.Group(), fin = new T.BoxGeometry(.07, 2.6, .55), plate = new T.BoxGeometry(3.6, .1, .8);
+        for (let i = 0; i < 11; i++) { const p = part(fin, blue, (i - 5) * .3, 0, 0); p.rotation.y = Math.sin(i * .6) * .9; g.add(p); }
+        g.add(part(plate, card, 0, -1.35, 0), part(plate, card, 0, 1.35, 0));
+        return g;
+      }
+    };
+  };
+
+  // process studies: five models floating among the plates, rising from different depths
+  when(shelf, (T, el) => {
+    el.classList.add('is-on');
+    const s = stage(T, el, 30), make = models(T);
+    // [model, x %, y %, size, depth]
+    const wide = [['tower', 17, 43, 1, 1.3], ['frame', 84, 40, 1.05, .7], ['louvres', 42, 14, .8, .5], ['hypar', 47, 84, .9, 1.1], ['dome', 64, 88, .75, 1.6]];
+    const narrow = [['tower', 18, 50, 1.1, 1], ['dome', 50, 48, .9, 1.4], ['frame', 82, 52, 1.05, .8]];
+    const items = wide.map(([name], i) => {
+      const holder = new T.Group();
+      holder.add(make[name]());
+      s.scene.add(holder);
+      return { name, holder, spin: i % 2 ? -.22 : .26, phase: i * 1.7, at: [0, 0], depth: 1 };
+    });
+    s.layout = () => {
+      const roomy = innerWidth > 760, list = roomy ? wide : narrow;
+      items.forEach(item => {
+        const spot = list.find(([name]) => name === item.name);
+        item.holder.visible = !!spot;
+        if (!spot) return;
+        const [, x, y, k, d] = spot;
+        item.at = [(x / 100 - .5) * s.view.vw, (.5 - y / 100) * s.view.vh];
+        item.depth = d;
+        item.holder.scale.setScalar(Math.min(s.view.vw * (roomy ? .15 : .26), s.view.vh * (roomy ? .3 : .8)) * k / 3.4);
+      });
+    };
+    let pointer = [0, 0];
+    if (!still && matchMedia('(pointer: fine)').matches) addEventListener('pointermove', event => { pointer = [event.clientX / innerWidth - .5, .5 - event.clientY / innerHeight]; }, { passive: true });
+    s.tick = t => {
+      const box = el.getBoundingClientRect();
+      const p = still ? 1 : Math.min(1, Math.max(0, (innerHeight - box.top) / (innerHeight / 2 + box.height / 2)));
+      const rest = (1 - p) ** 3;
+      s.camera.position.x += (pointer[0] * 1.2 - s.camera.position.x) * .05;
+      s.camera.position.y += (pointer[1] * .8 - s.camera.position.y) * .05;
+      s.camera.lookAt(0, 0, 0);
+      items.forEach(item => {
+        const bob = still ? 0 : Math.sin(t * .9 + item.phase) * .12;
+        item.holder.position.set(item.at[0], item.at[1] - rest * item.depth * s.view.vh * .35 + bob, 0);
+        item.holder.rotation.y = (still ? 0 : t * item.spin) + item.phase + rest * 1.2;
+        item.holder.rotation.x = .35 - rest * .6 * item.depth + (still ? 0 : Math.sin(t * .6 + item.phase) * .08);
+      });
+    };
+    s.resize();
+  });
+
+  // research: a parametric surface that keeps reshaping, coloured like an analysis map; drag to turn
+  when(lab, (T, el) => {
+    const s = stage(T, el, 34), figure = el.closest('figure');
+    const geo = new T.PlaneGeometry(8, 8, 44, 44), pos = geo.attributes.position, base = Float32Array.from(pos.array);
+    const colors = new Float32Array(pos.count * 3);
+    geo.setAttribute('color', new T.BufferAttribute(colors, 3));
+    const skin = new T.MeshStandardMaterial({ vertexColors: true, roughness: .85, metalness: 0, flatShading: true, side: T.DoubleSide });
+    const wire = new T.MeshBasicMaterial({ color: token('--color-2'), wireframe: true, transparent: true, opacity: .16 });
+    const surface = new T.Group();
+    surface.add(new T.Mesh(geo, skin), new T.Mesh(geo, wire));
+    surface.rotation.x = -1.05;
+    const holder = new T.Group();
+    holder.add(surface);
+    s.scene.add(holder);
+    const low = new T.Color(token('--color-10')), mid = new T.Color(token('--color-9')), high = new T.Color(token('--color-8')), c = new T.Color();
+    const shape = t => {
+      for (let i = 0; i < pos.count; i++) {
+        const x = base[i * 3], y = base[i * 3 + 1];
+        const z = Math.sin(x * .8 + t * .7) * Math.cos(y * .7 - t * .5) * .9 + Math.sin((x + y) * .5 + t * .4) * .35;
+        pos.setZ(i, z);
+        const k = Math.min(1, Math.max(0, (z + 1) / 2));
+        if (k < .5) c.copy(low).lerp(mid, k * 2); else c.copy(mid).lerp(high, (k - .5) * 2);
+        colors[i * 3] = c.r; colors[i * 3 + 1] = c.g; colors[i * 3 + 2] = c.b;
+      }
+      pos.needsUpdate = true;
+      geo.attributes.color.needsUpdate = true;
+      geo.computeVertexNormals();
+    };
+    let turn = .6, tilt = 0, drag = null;
+    el.addEventListener('pointerdown', event => { drag = [event.clientX, event.clientY, turn, tilt]; el.setPointerCapture(event.pointerId); el.classList.add('is-drag'); });
+    el.addEventListener('pointermove', event => {
+      if (!drag) return;
+      turn = drag[2] + (event.clientX - drag[0]) * .01;
+      tilt = Math.max(-.45, Math.min(.45, drag[3] + (event.clientY - drag[1]) * .006));
+      if (still) s.draw();
+    });
+    const end = () => { drag = null; el.classList.remove('is-drag'); };
+    el.addEventListener('pointerup', end);
+    el.addEventListener('pointercancel', end);
+    s.layout = () => holder.scale.setScalar(Math.min(s.view.vw, s.view.vh) / 11);
+    s.tick = (t, dt) => {
+      if (!drag && !still) turn += dt * .12;
+      holder.rotation.y = turn;
+      holder.rotation.x = tilt;
+      shape(still ? 1.2 : t);
+    };
+    s.resize();
+    requestAnimationFrame(() => figure?.classList.add('is-3d'));
+  });
+})();
+</script>
+<script data-8b-part="section-script:contact">
+(() => {
+  const form = document.querySelector('#contact .ct__form');
+  const status = form.querySelector('.ct__status');
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const subject = `Portfolio enquiry from ${data.get('name')}`;
+    const body = `${data.get('message')}\n\n${data.get('name')}\n${data.get('email')}`;
+    location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    status.textContent = form.dataset.sent;
+  });
+})();
+</script>
+<script data-8b-part="motion-kit">
+(() => {
+const live = document.documentElement.hasAttribute('data-8b-live');
+const measures = new Set();
+let queued = false;
+const run = fn => { try { fn(); } catch (error) { console.error('[motion-kit] measure failed', error); } };
+const remeasure = () => {
+if (queued) return;
+queued = true;
+requestAnimationFrame(() => { queued = false; measures.forEach(run); realign(); });
+};
+const realign = () => document.getAnimations().forEach(animation => {
+if (animation.timeline && animation.timeline !== document.timeline && animation.playState === 'running') { animation.pause(); animation.play(); }
+});
+window.motionKit = {
+live,
+box(element) {
+if (!(element instanceof HTMLElement)) { const r = element.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }; }
+let x = 0, y = 0, node = element;
+while (node) { x += node.offsetLeft; y += node.offsetTop; node = node.offsetParent; }
+return { x, y, w: element.offsetWidth, h: element.offsetHeight };
+},
+set(element, vars) { for (const [name, value] of Object.entries(vars)) element.style.setProperty(name, String(value)); },
+measure(fn) { if (!live) return; measures.add(fn); run(fn); },
+scene(id, fn) {
+if (!live) return;
+try { fn(); } catch (error) {
+console.error(`[motion-kit] scene ${id} failed; its section stays static`, error);
+document.querySelector(`style[data-8b-part="scene:${id}"]`)?.setAttribute('media', 'not all');
+}
+}
+};
+if (!live) { window.motionReady = Promise.resolve(); return; }
+const number = () => document.querySelectorAll('[data-8b-items]').forEach(group => {
+let items;
+try { items = [...group.querySelectorAll(group.getAttribute('data-8b-items'))]; } catch { return; }
+items.forEach((item, index) => { item.style.setProperty('--i', index); item.style.setProperty('--n', items.length); });
+});
+number();
+measures.add(number);
+requestAnimationFrame(realign);
+new ResizeObserver(remeasure).observe(document.body);
+document.fonts?.ready.then(remeasure);
+addEventListener('load', remeasure);
+window.motionReady = (document.fonts?.ready ?? Promise.resolve()).then(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+})();
+(() => {
+const kit = window.motionKit;
+if (!kit.live || !matchMedia('(pointer: fine)').matches) return;
+let target = scrollY, current = scrollY, last = 0, running = false, paused = false;
+const inner = (node, dy) => {
+for (; node && node !== document.body && node !== document.documentElement; node = node.parentElement) {
+if (!/(auto|scroll)/.test(getComputedStyle(node).overflowY) || node.scrollHeight <= node.clientHeight) continue;
+if (dy > 0 ? node.scrollTop + node.clientHeight < node.scrollHeight - 1 : node.scrollTop > 0) return true;
+}
+return false;
+};
+const step = now => {
+current += (target - current) * (1 - Math.exp(-5.3 * Math.min(0.05, (now - last) / 1000)));
+last = now;
+if (Math.abs(target - current) < 0.5) current = target;
+scrollTo({ top: current, behavior: 'instant' });
+if (current !== target) requestAnimationFrame(step); else running = false;
+};
+addEventListener('wheel', event => {
+if (paused || event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY) || inner(event.target, event.deltaY)) return;
+event.preventDefault();
+if (!running) target = current = scrollY;
+const unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? innerHeight : 1;
+target = Math.max(0, Math.min(document.documentElement.scrollHeight - innerHeight, target + event.deltaY * unit * 0.95));
+if (!running) { running = true; last = performance.now(); requestAnimationFrame(step); }
+}, { passive: false });
+kit.wheel = { stop() { paused = true; }, start() { paused = false; } };
+})();
+(() => {
+const kit = window.motionKit;
+if (!kit.live) return;
+const at = element => {
+const own = /^(\d{1,3}(?:\.\d+)?)%$/.exec((element.getAttribute('data-8b-enter') || '').trim());
+return own && +own[1] <= 100 ? own[1] / 100 : 0.88;
+};
+let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element) }));
+let queued = false;
+const check = () => {
+queued = false;
+pending = pending.filter(item => {
+if (item.y > scrollY + innerHeight * item.at) return true;
+item.element.classList.add('is-in');
+return false;
+});
+};
+const queue = () => { if (!queued) { queued = true; requestAnimationFrame(check); } };
+kit.measure(() => { pending.forEach(item => { item.y = kit.box(item.element).y; }); queue(); });
+addEventListener('scroll', queue, { passive: true });
+})();
+(() => {
+const kit = window.motionKit;
+if (!kit.live) return;
+const sheet = new CSSStyleSheet();
+sheet.replaceSync('.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}.line:not(:last-child){margin-bottom:0}.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+const sources = new WeakMap(), widths = new WeakMap();
+const graphemes = typeof Intl.Segmenter === 'function'
+? text => [...new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(text)].map(part => part.segment)
+: text => [...text];
+const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
+const split = element => {
+const mode = element.getAttribute('data-8b-split');
+if (sources.has(element)) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
+const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
+while (walker.nextNode()) texts.push(walker.currentNode);
+let index = 0;
+for (const node of texts) {
+const fragment = document.createDocumentFragment();
+for (const piece of node.data.split(/(\s+)/)) {
+if (!piece) continue;
+if (/^\s+$/.test(piece)) { fragment.append(piece); continue; }
+const word = span('w');
+if (mode === 'chars') {
+word.setAttribute('aria-hidden', 'true');
+for (const character of graphemes(piece)) { const c = span('c', character); c.style.setProperty('--i', index++); word.append(c); }
+} else {
+word.textContent = piece;
+if (mode === 'words') word.style.setProperty('--i', index++);
+}
+fragment.append(word);
+}
+node.replaceWith(fragment);
+}
+if (mode === 'chars') element.append(span('kit-sr', element.textContent.replace(/\s+/g, ' ').trim()));
+if (mode === 'lines') {
+const lines = [];
+let top = null;
+for (const child of [...element.childNodes]) {
+const probe = child.nodeType === 1 ? child : null;
+const at = probe ? probe.getBoundingClientRect().top : top;
+if (probe && (top === null || Math.abs(at - top) > 2)) { lines.push([]); top = at; }
+if (!lines.length) lines.push([]);
+lines.at(-1).push(child);
+}
+lines.forEach((nodes, i) => {
+const line = span('line'), inner = span('line__in');
+line.style.setProperty('--i', i);
+nodes[0].before(line);
+inner.append(...nodes);
+line.append(inner);
+});
+index = lines.length;
+widths.set(element, element.clientWidth);
+}
+element.style.setProperty('--n', index);
+};
+const pending = [];
+let busy = false;
+const drain = () => {
+if (busy) return;
+const element = pending.shift();
+if (!element) return;
+busy = true;
+setTimeout(() => { try { split(element); } catch (error) { console.error('[motion-kit] split failed', error); } busy = false; drain(); }, 0);
+};
+const near = new IntersectionObserver(entries => entries.forEach(entry => {
+if (!entry.isIntersecting) return;
+near.unobserve(entry.target);
+pending.push(entry.target);
+drain();
+}), { rootMargin: '100% 0px 100% 0px' });
+(document.fonts?.ready ?? Promise.resolve()).then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
+kit.measure(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => {
+if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); }
+}));
+})();
+(() => {
+if (!window.motionKit.live) return;
+const sheet = new CSSStyleSheet();
+sheet.replaceSync('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+const watch = new IntersectionObserver(entries => entries.forEach(entry => entry.target.toggleAttribute('data-8b-off', !entry.isIntersecting)));
+const watched = new WeakSet();
+const scan = () => document.getAnimations().forEach(animation => {
+const element = animation.effect?.target;
+if (!element || watched.has(element) || animation.effect.getTiming().iterations !== Infinity || animation.timeline !== document.timeline) return;
+watched.add(element);
+watch.observe(element);
+});
+scan();
+addEventListener('load', scan);
+document.addEventListener('animationstart', scan, true);
+})();
+(() => {
+const kit = window.motionKit;
+kit.track = () => {};
+if (!kit.live) return;
+const named = { top: 0, center: 0.5, bottom: 1 };
+const point = text => text.trim().split(/\s+/).map(word => named[word] ?? parseFloat(word) / 100);
+kit.track = (element, start, end, fn) => {
+const [s0, v0] = point(start), [s1, v1] = point(end);
+let queued = false;
+const run = () => {
+queued = false;
+const box = element.getBoundingClientRect(), vh = innerHeight;
+const d0 = box.top + box.height * s0 - vh * v0, d1 = box.top + box.height * s1 - vh * v1;
+fn(d1 === d0 ? (d0 <= 0 ? 1 : 0) : Math.min(1, Math.max(0, -d0 / (d1 - d0))));
+};
+addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(run); } }, { passive: true });
+kit.measure(run);
+};
+})();
+</script>
+<script data-8b-part="scene-script:opening">
+motionKit.scene("opening", () => {
+  const section = document.getElementById('opening');
+  const panel = section.querySelector('.hero__panel');
+  const ghost = section.querySelector('.hero__ghost');
+  const lens = section.querySelector('.about__lens');
+  const stack = section.querySelector('.about__stack');
+  const front = section.querySelector('.about__card--front');
+  const offset = node => { let x = 0, y = 0; while (node && node !== section) { x += node.offsetLeft; y += node.offsetTop; node = node.offsetParent; } return { x, y }; };
+  motionKit.measure(() => {
+    const p = offset(panel), centre = offset(stack), w = panel.offsetWidth, h = panel.offsetHeight, cx = p.x + w / 2, cy = p.y + h / 2;
+    motionKit.set(section, {
+      '--opening-hw': `${w / 2}px`,
+      '--opening-hh': `${h / 2}px`,
+      '--opening-scale': front.offsetWidth * .94 / w,
+      '--opening-dx': `${centre.x - front.offsetWidth * .12 - cx}px`,
+      '--opening-dy': `${centre.y + front.offsetHeight * .1 - cy}px`,
+      '--opening-swing': `${innerWidth > 760 ? innerWidth * .2 - cx : 0}px`
+    });
+    for (const copy of [ghost, lens]) { const o = offset(copy); motionKit.set(copy, { '--opening-ox': `${cx - o.x}px`, '--opening-oy': `${cy - o.y}px` }); }
+  });
+});
+</script>
+<script data-8b-part="scene-script:deal">
+motionKit.scene("deal", () => {
+  const list = document.querySelector('#collections .col__looks');
+  const looks = [...list.querySelectorAll(':scope > .col__look')];
+  motionKit.measure(() => looks.forEach(look => motionKit.set(look, {
+    '--collections-pile-x': `${list.offsetWidth / 2 - (look.offsetLeft + look.offsetWidth / 2)}px`,
+    '--collections-pile-y': `${looks[0].offsetHeight / 2 - (look.offsetTop + look.offsetHeight / 2)}px`
+  })));
+});
+</script>
+<script data-8b-part="scene-script:index">
+motionKit.scene("index", () => {
+  const section = document.getElementById('index');
+  const list = section.querySelector('.idx__rows');
+  const rows = [...list.querySelectorAll(':scope > .idx__row')];
+  const preview = section.querySelector('.idx__preview');
+  const shots = [...preview.querySelectorAll('.idx__shot')];
+  if (!rows.length || !shots.length) return;
+  let active = rows.findIndex(row => row.classList.contains('is-active'));
+  if (active < 0) active = 0;
+  let fromScroll = active, pointing = false, layer = shots.length, last = null;
+  const place = () => motionKit.set(preview, { translate: `0 ${rows[active].offsetTop - rows[0].offsetTop}px` });
+  const show = index => {
+    if (index === active) return;
+    rows[active].classList.remove('is-active');
+    rows[index].classList.add('is-active');
+    const shot = shots[index % shots.length];
+    motionKit.set(shot, { 'z-index': ++layer, 'clip-path': 'inset(0% 0% 0% 0%)' });
+    last?.cancel();
+    const wipe = last = shot.animate({ clipPath: ['inset(100% 0% 0% 0%)', 'inset(0% 0% 0% 0%)'] }, { duration: 600, easing: 'cubic-bezier(0.76, 0, 0.24, 1)' });
+    wipe.onfinish = () => shots.forEach(other => { if (other !== shot) motionKit.set(other, { 'clip-path': 'inset(0% 0% 100% 0%)' }); });
+    motionKit.set(preview, { rotate: index % 2 ? '-8deg' : '8deg' });
+    active = index;
+    place();
+  };
+  motionKit.measure(place);
+  motionKit.track(list, 'top 72%', 'bottom 42%', progress => { fromScroll = Math.min(rows.length - 1, Math.floor(progress * rows.length)); if (!pointing) show(fromScroll); });
+  const enter = event => { const index = rows.indexOf(event.currentTarget); if (index > -1) { pointing = true; show(index); } };
+  const leave = () => { pointing = false; show(fromScroll); };
+  rows.forEach(row => { row.addEventListener('pointerenter', enter); row.addEventListener('focusin', enter); });
+  list.addEventListener('pointerleave', leave);
+  list.addEventListener('focusout', leave);
+});
+</script>
+<script data-8b-part="scene-script:shutter">
+motionKit.scene("shutter", () => {
+  const photo = document.querySelector('#arrivals .arr__photo');
+  const img = photo.querySelector(':scope > img');
+  let strips = [];
+  const build = count => {
+    strips.forEach(strip => strip.remove());
+    strips = Array.from({ length: count }, () => {
+      const strip = document.createElement('div');
+      strip.className = 'arr__strip';
+      strip.setAttribute('aria-hidden', 'true');
+      const copy = img.cloneNode();
+      copy.alt = '';
+      copy.removeAttribute('loading');
+      copy.removeAttribute('fetchpriority');
+      strip.append(copy);
+      photo.append(strip);
+      return strip;
+    });
+  };
+  motionKit.measure(() => {
+    const count = matchMedia('(min-width: 761px)').matches ? 5 : 3;
+    if (strips.length !== count) build(count);
+    const width = photo.offsetWidth, step = width / count;
+    strips.forEach((strip, index) => motionKit.set(strip, { left: `${index * step}px`, width: `${Math.ceil(step) + 1}px` }));
+    strips.forEach((strip, index) => motionKit.set(strip.firstChild, { width: `${width}px`, left: `${-index * step}px` }));
+  });
+});
+</script>
+<script data-8b-part="scene-script:stores">
+motionKit.scene("stores", () => {
+  const list = document.querySelector('#contact .ct__stores');
+  const stores = [...list.querySelectorAll(':scope > .ct__store')];
+  if (!stores.length) return;
+  const bar = document.createElement('div');
+  bar.className = 'ct__bar';
+  bar.setAttribute('aria-hidden', 'true');
+  list.append(bar);
+  const out = t => 1 - (1 - t) ** 3, inOut = t => t < .5 ? 4 * t ** 3 : 1 - 4 * (1 - t) ** 3, into = t => t ** 3;
+  let rows = [], steps = [];
+  motionKit.measure(() => {
+    const first = stores[0].offsetHeight, last = stores[stores.length - 1];
+    rows = stores.map(store => ({ store, top: store.offsetTop, h: store.offsetHeight }));
+    motionKit.set(bar, { height: `${first}px` });
+    steps = [{ at: 0, length: .5, ease: out, y: [rows[0].top, rows[0].top], s: [0, 1] }];
+    rows.slice(1).forEach((row, index) => steps.push({ at: 1 + index * 1.5, length: 1, ease: inOut, y: [rows[index].top, row.top], s: [rows[index].h / first, row.h / first] }));
+    const end = rows[rows.length - 1];
+    steps.push({ at: stores.length * 1.5 - .5, length: .5, ease: into, y: [end.top, last.offsetTop + last.offsetHeight], s: [end.h / first, 0] });
+  });
+  motionKit.track(list, 'top 72%', 'bottom 38%', progress => {
+    const time = progress * stores.length * 1.5;
+    const step = steps.findLast(item => time >= item.at) ?? steps[0];
+    const t = step.ease(Math.min(1, (time - step.at) / step.length));
+    const y = step.y[0] + (step.y[1] - step.y[0]) * t, scale = step.s[0] + (step.s[1] - step.s[0]) * t;
+    motionKit.set(bar, { translate: `0 ${y}px`, scale: `1 ${scale}` });
+    const middle = y + rows[0].h * scale / 2;
+    rows.forEach(row => row.store.classList.toggle('is-lit', scale > .5 && middle >= row.top && middle < row.top + row.h));
+  });
+});
+</script>
+</body>
+</html>
